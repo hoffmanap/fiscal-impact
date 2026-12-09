@@ -58,7 +58,7 @@ function score(it) {
   if (it.privateStreets || it.noNewStreets) { streetMode = 'actual'; basis = it.privateStreets ? 'Private streets: no City cost' : 'No new public streets'; }
   else if (segs && segs.length) { streetMode = 'actual'; basis = 'From plat: ' + segs.map(s => `${s.len} ft ${s.type}`).join(', '); }
   else if (!/subdivision|plat/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }
-  const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: it.unitVal || {} };
+  const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: Object.assign({}, it.existingBuildings ? { mf: 82426 } : {}, it.unitVal || {}) };
   RES.concat(COM).forEach(k => p[k] = num(pr[k]) || 0);
   const r = compute(p, A);
   const be = units > 0 ? breakEven(p, A) : null;

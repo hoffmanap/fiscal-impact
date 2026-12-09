@@ -14,3 +14,5 @@ Per meeting: `date` (YYYY-MM-DD), `agendaUrl`, `items[]`. Per item:
 `unitVal` (per-item home value override, e.g. `{"sfd": 372000}`),
 `scorable: false` with `statusLabel` and `reason` for items that are not scored (ETJ, minutes, waivers).
 Items with no `acres` or no `program` show as "Needs input". Nothing is guessed.
+
+Apartment value: new construction uses $134,350 a unit by default. Set `"existingBuildings": true` on an item to use the $82,426 existing-building value instead.
