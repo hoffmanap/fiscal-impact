@@ -2,9 +2,9 @@
 
 - `data/agendas.json`: every City Plan Commission item, one entry per case (the only file edited by hand).
 - `data/scored.json`: output of `score.mjs`. Do not edit.
-- `cpc-dashboard.html`: standalone dashboard built from `scored.json`. Open it in a browser.
+- `../index.html`: the published dashboard, rebuilt from `scored.json` by the workflow (GitHub Pages serves it from the repo root).
 
-Run locally: `node score.mjs && node build.mjs` (Node 18+, no dependencies).
+Run locally: `node score.mjs && node build.mjs` (writes `index.html` at the repo root) (Node 18+, no dependencies).
 
 ## agendas.json fields
 Per meeting: `date` (YYYY-MM-DD), `agendaUrl`, `items[]`. Per item:

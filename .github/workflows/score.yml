@@ -8,6 +8,7 @@ on:
       - 'cpc-dashboard/data/agendas.json'
       - 'cpc-dashboard/score.mjs'
       - 'cpc-dashboard/template.html'
+      - 'cpc-dashboard/build.mjs'
       - 'fiscal-evaluator/fiscal-evaluator.html'
   workflow_dispatch:
 permissions:
@@ -25,5 +26,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add cpc-dashboard/data/scored.json cpc-dashboard/cpc-dashboard.html
+          git add cpc-dashboard/data/scored.json index.html
           git diff --cached --quiet || (git commit -m "Re-score agenda items" && git push)
