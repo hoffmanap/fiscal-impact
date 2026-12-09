@@ -27,6 +27,39 @@ function altNet(p, mode) {
   return { total: r.total - r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR, repl: r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR };
 }
 
+
+// Line-by-line breakdown for one view: operating (model as published, with resurfacing), lifecycle (adds replacement of new streets), stress.
+function detailFor(p) {
+  const out = {};
+  for (const mode of ['operating', 'lifecycle', 'stress']) {
+    const B = defaultAssumptions();
+    if (mode === 'stress') { B.depts.forEach(d => d.varb = 1); B.gfRate *= 0.9; }
+    const r = compute(p, B);
+    const dept = (names, sel) => B.depts.filter(d => sel(d)).reduce((s, d) => s + (d.nexus === 'res' ? r.resHours / B.resHours : r.svcHours / B.totalHours) * d.net * d.varb, 0);
+    const core = d => /^(Fire|Police|Public Health)$/.test(d.name);
+    const share = B.depts.filter(d => !core(d) && d.nexus === 'svc')[0].varb;
+    const repl = mode === 'operating' ? 0 : r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR;
+    let raw = 0; const L = (g, l, v, n) => { raw += v; return { g, l, v: Math.round(v), n: n || '' }; };
+    const lines = [
+      L('Revenue', 'General Fund property tax', r.gf.rev.property, `$${(r.value / 1e6).toFixed(2)}M taxable value at ${(B.gfRate).toFixed(4)} per $100${mode === 'stress' ? ' (stress: rate x 0.9)' : ''}`),
+      L('Revenue', 'General Fund sales tax', r.gf.rev.sales, `$${Math.round(r.taxable).toLocaleString('en-US')} taxable resident spending`),
+      L('Revenue', 'General Fund other revenue', r.gf.rev.other, `${Math.round(r.svcHours).toLocaleString('en-US')} service hours`),
+      L('Revenue', 'Sun Metro sales tax', r.sm.rev.sales, ''),
+      L('Revenue', 'Sun Metro other revenue', r.sm.rev.other, ''),
+      L('Cost', 'Police, Fire and Public Health', -dept(0, core), '100% variable with population in every view'),
+      L('Cost', 'Library', -B.depts.filter(d => d.nexus === 'res').reduce((s, d) => s + r.resHours / B.resHours * d.net * d.varb, 0), 'per resident'),
+      L('Cost', 'Other General Fund departments', -dept(0, d => !core(d) && d.nexus === 'svc'), `${Math.round(share * 100)}% treated as variable with population`),
+      L('Cost', 'Parks', -r.gf.exp.parks, `${B.parkAcresPer1000} acres per 1,000 residents`),
+      L('Cost', 'Street maintenance', -r.gf.exp.streets, `${r.laneMiles.toFixed(2)} new lane miles`),
+      L('Cost', 'Sun Metro service', -r.sm.exp.services, ''),
+      L('Cost', 'Street resurfacing', -r.life, `${r.clMiles.toFixed(2)} new centerline miles`),
+      L('Cost', 'Street replacement (annualized)', -repl, mode === 'operating' ? 'not charged in this view' : `${r.laneMiles.toFixed(2)} lane mi x $${Math.round(REPL_PER_LANE_MI).toLocaleString('en-US')} / ${REPL_LIFE_YR} yr`)
+    ];
+    out[mode] = { lines, total: Math.round(raw), inputs: { residents: Math.round(r.pop), value: Math.round(r.value), service_hours: Math.round(r.svcHours), lane_miles: +r.laneMiles.toFixed(2) } };
+  }
+  return out;
+}
+
 const RES = ['sfd', 'sfa', 'mf'], COM = ['retail', 'office', 'ind', 'lodging'];
 // Break-even average home value under an alternative view: scale residential values until the view's net is zero.
 function beView(p, mode) {
@@ -67,7 +100,7 @@ function score(it) {
     status: r.total >= 0 ? 'Net positive' : 'Net negative',
     net_annual: Math.round(r.total), net_lifecycle: Math.round(lc.total), net_stress: Math.round(st.total), be_lifecycle: beView(p, 'lifecycle'), be_stress: beView(p, 'stress'), street_replacement: Math.round(lc.repl), before_resurf: Math.round(r.totalOp), net_per_acre: Math.round(r.perAcreNet),
     gf_net: Math.round(r.gf.net), sm_net: Math.round(r.sm.net), resurfacing: Math.round(r.life),
-    lane_miles: +r.laneMiles.toFixed(3), breakeven_value: be && be.avg ? Math.round(be.avg) : null, street_basis: basis
+    lane_miles: +r.laneMiles.toFixed(3), detail: detailFor(p), breakeven_value: be && be.avg ? Math.round(be.avg) : null, street_basis: basis
   });
   if (/^Assumed/.test(basis)) row.missing.push('street lengths (assumed)');
   return row;

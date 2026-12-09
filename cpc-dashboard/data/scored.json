@@ -122,7 +122,276 @@
    "gf_net": 2640,
    "sm_net": -10,
    "resurfacing": 0,
-   "lane_miles": 0
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3950,
+       "n": "$0.74M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -132,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 2630,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3950,
+       "n": "$0.74M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -132,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 2630,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3555,
+       "n": "$0.74M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -527,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 1840,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    }
+   }
   },
   {
    "meeting": "2026-12-03",
@@ -156,7 +425,276 @@
    "gf_net": 63076,
    "sm_net": -289,
    "resurfacing": 19134,
-   "lane_miles": 1.754
+   "lane_miles": 1.754,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 118486,
+       "n": "$22.32M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3006,
+       "n": "$300,622 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 12801,
+       "n": "2,428 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1503,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 867,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -43349,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1798,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -3954,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -16115,
+       "n": "1.75 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2659,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -19134,
+       "n": "0.61 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 43652,
+     "inputs": {
+      "residents": 120,
+      "value": 22320000,
+      "service_hours": 2428,
+      "lane_miles": 1.75
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 118486,
+       "n": "$22.32M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3006,
+       "n": "$300,622 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 12801,
+       "n": "2,428 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1503,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 867,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -43349,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1798,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -3954,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -16115,
+       "n": "1.75 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2659,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -19134,
+       "n": "0.61 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -44157,
+       "n": "1.75 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -505,
+     "inputs": {
+      "residents": 120,
+      "value": 22320000,
+      "service_hours": 2428,
+      "lane_miles": 1.75
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 106637,
+       "n": "$22.32M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3006,
+       "n": "$300,622 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 12801,
+       "n": "2,428 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1503,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 867,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -43349,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1798,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -15816,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -16115,
+       "n": "1.75 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2659,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -19134,
+       "n": "0.61 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -44157,
+       "n": "1.75 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -24216,
+     "inputs": {
+      "residents": 120,
+      "value": 22320000,
+      "service_hours": 2428,
+      "lane_miles": 1.75
+     }
+    }
+   }
   },
   {
    "meeting": "2026-12-03",
@@ -261,7 +799,7 @@
    "zone_to": "A-3/O",
    "staff_rec": "Approval with condition (no office warehouse)",
    "outcome": "",
-   "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at the model default $230k per apartment (GEPAR multi-family median, Nov 2026, only 8 sales).",
+   "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at $134,350 per new apartment (median per unit, MLS multifamily buildings built 2010 or later, 95 sales).",
    "source": "Staff report BC-2768 uploaded 12/8",
    "units": 160,
    "nonres_sf": 0,
@@ -280,7 +818,276 @@
    "gf_net": 4204,
    "sm_net": -3332,
    "resurfacing": 0,
-   "lane_miles": 0
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 114112,
+       "n": "$21.50M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2895,
+       "n": "$289,524 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 34136,
+       "n": "6,476 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1448,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 2311,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -115599,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -4796,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -10544,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -16000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -7091,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 872,
+     "inputs": {
+      "residents": 320,
+      "value": 21496000,
+      "service_hours": 6476,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 114112,
+       "n": "$21.50M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2895,
+       "n": "$289,524 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 34136,
+       "n": "6,476 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1448,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 2311,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -115599,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -4796,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -10544,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -16000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -7091,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 872,
+     "inputs": {
+      "residents": 320,
+      "value": 21496000,
+      "service_hours": 6476,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 102700,
+       "n": "$21.50M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2895,
+       "n": "$289,524 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 34136,
+       "n": "6,476 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1448,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 2311,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -115599,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -4796,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -42177,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -16000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -7091,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -42171,
+     "inputs": {
+      "residents": 320,
+      "value": 21496000,
+      "service_hours": 6476,
+      "lane_miles": 0
+     }
+    }
+   }
   },
   {
    "meeting": "2026-11-05",
@@ -464,7 +1271,276 @@
    "gf_net": 2640,
    "sm_net": -10,
    "resurfacing": 0,
-   "lane_miles": 0
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3950,
+       "n": "$0.74M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -132,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 2630,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3950,
+       "n": "$0.74M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -132,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 2630,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3555,
+       "n": "$0.74M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 100,
+       "n": "$10,021 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 427,
+       "n": "81 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 50,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 29,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -1445,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -60,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -527,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -89,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 1840,
+     "inputs": {
+      "residents": 4,
+      "value": 744000,
+      "service_hours": 81,
+      "lane_miles": 0
+     }
+    }
+   }
   },
   {
    "meeting": "2026-11-05",
@@ -530,7 +1606,7 @@
  "meta": [
   {
    "label": "score.mjs",
-   "value": "// Scores City Plan Commission agenda items with the fiscal evaluator's own engine.\n// Usage: node score.mjs agendas.json scored.json\n// The engine (compute, breakEven, defaultAssumptions) is read from the evaluator source so both tools stay in step.\nimport fs from 'node:fs';\nimport vm from 'node:vm';\nimport path from 'node:path';\nimport { fileURLToPath } from 'node:url';\n\nconst here = path.dirname(fileURLToPath(import.meta.url));\nconst EVAL = path.join(here, '..', 'fiscal-evaluator', 'fiscal-evaluator.html');\nconst [inFile = path.join(here, 'data/agendas.json'), outFile = path.join(here, 'data/scored.json')] = process.argv.slice(2);\n\nconst html = fs.readFileSync(EVAL, 'utf8');\nconst a = html.indexOf('// ---- Fiscal engine'), b = html.indexOf('const $=id=>');\nif (a < 0 || b < 0) throw new Error('Could not find the fiscal engine in the evaluator source');\nconst ctx = {}; vm.createContext(ctx);\nvm.runInContext(html.slice(a, b) + '\\n;globalThis.E={compute,breakEven,defaultAssumptions};', ctx);\nconst { compute, breakEven, defaultAssumptions } = ctx.E;\nconst A = defaultAssumptions();\n// Alternative views. Lifecycle: headline minus full street replacement, annualized (public network value $3.6B / 2,383 lane mi / 60 yr).\n// Stress: lifecycle, plus every department cost fully allocated (variability 100%), plus taxable value at 90% of price.\nconst REPL_PER_LANE_MI = 3.6e9 / 2383, REPL_LIFE_YR = 60;\nfunction altNet(p, mode) {\n  const B = defaultAssumptions();\n  if (mode === 'stress') { B.depts.forEach(d => d.varb = 1); B.gfRate *= 0.9; }\n  const r = compute(p, B);\n  return { total: r.total - r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR, repl: r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR };\n}\n\nconst RES = ['sfd', 'sfa', 'mf'], COM = ['retail', 'office', 'ind', 'lodging'];\n// Break-even average home value under an alternative view: scale residential values until the view's net is zero.\nfunction beView(p, mode) {\n  const eff = k => (p.unitVal && +p.unitVal[k] > 0) ? +p.unitVal[k] : A.lu[k].value;\n  const units = RES.reduce((s, k) => s + (+p[k] || 0), 0); if (!(units > 0)) return null;\n  const valRes = RES.reduce((s, k) => s + (+p[k] || 0) * eff(k), 0);\n  const at = m => { const q = Object.assign({}, p, { unitVal: {} }); RES.forEach(k => q.unitVal[k] = eff(k) * m); return altNet(q, mode).total; };\n  if (at(0.02) >= 0) return Math.round(0.02 * valRes / units);\n  if (at(8) < 0) return null;\n  let lo = 0.02, hi = 8; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (at(m) >= 0) hi = m; else lo = m; }\n  return Math.round(hi * valRes / units);\n}\nconst NON_DEV = /minutes|waiver|sidewalk|extension|appeal|amendment to the code|text amendment|election|briefing|discussion/i;\nconst num = v => (v === '' || v == null || isNaN(+v)) ? null : +v;\n\nfunction score(it) {\n  const pr = it.program || {};\n  const units = RES.reduce((s, k) => s + (num(pr[k]) || 0), 0);\n  const sf = COM.reduce((s, k) => s + (num(pr[k]) || 0), 0);\n  const acres = num(it.acres);\n  const row = { units, nonres_sf: sf, net_annual: null, net_lifecycle: null, net_stress: null, be_lifecycle: null, be_stress: null, street_replacement: null, before_resurf: null, net_per_acre: null, breakeven_value: null, street_basis: '', missing: [] };\n  if (it.scorable === false || (!it.scorable && NON_DEV.test(it.type + ' ' + (it.title || '')))) { row.status = it.statusLabel || 'Not scored'; row.missing = [it.reason || 'Not a development proposal']; return row; }\n  if (!(acres > 0)) row.missing.push('site acreage');\n  if (!(units > 0 || sf > 0)) row.missing.push('units or floor area');\n  if (row.missing.length) { row.status = 'Needs input'; return row; }\n\n  const segs = Array.isArray(it.segs) ? it.segs : null;\n  let streetMode = 'uniform', basis = 'Assumed: 1.54 lane mi/acre (model average)';\n  if (it.privateStreets || it.noNewStreets) { streetMode = 'actual'; basis = it.privateStreets ? 'Private streets: no City cost' : 'No new public streets'; }\n  else if (segs && segs.length) { streetMode = 'actual'; basis = 'From plat: ' + segs.map(s => `${s.len} ft ${s.type}`).join(', '); }\n  else if (!/subdivision|plat/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }\n  const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: Object.assign({}, it.existingBuildings ? { mf: 82426 } : {}, it.unitVal || {}) };\n  RES.concat(COM).forEach(k => p[k] = num(pr[k]) || 0);\n  const r = compute(p, A);\n  const be = units > 0 ? breakEven(p, A) : null;\n  const lc = altNet(p, 'lifecycle'), st = altNet(p, 'stress');\n  Object.assign(row, {\n    status: r.total >= 0 ? 'Net positive' : 'Net negative',\n    net_annual: Math.round(r.total), net_lifecycle: Math.round(lc.total), net_stress: Math.round(st.total), be_lifecycle: beView(p, 'lifecycle'), be_stress: beView(p, 'stress'), street_replacement: Math.round(lc.repl), before_resurf: Math.round(r.totalOp), net_per_acre: Math.round(r.perAcreNet),\n    gf_net: Math.round(r.gf.net), sm_net: Math.round(r.sm.net), resurfacing: Math.round(r.life),\n    lane_miles: +r.laneMiles.toFixed(3), breakeven_value: be && be.avg ? Math.round(be.avg) : null, street_basis: basis\n  });\n  if (/^Assumed/.test(basis)) row.missing.push('street lengths (assumed)');\n  return row;\n}\n\nconst src = JSON.parse(fs.readFileSync(inFile, 'utf8'));\nconst rows = [];\nfor (const m of src.meetings) for (const it of m.items) {\n  const s = score(it);\n  rows.push({\n    meeting: m.date, item: it.item ?? '', case_no: it.case ?? '', type: it.type ?? '', title: it.title ?? '', location: it.location ?? '',\n    district: it.district ?? '', acres: num(it.acres), zone_from: it.zoneFrom ?? '', zone_to: it.zoneTo ?? '', staff_rec: it.staffRec ?? '',\n    outcome: it.outcome ?? '', notes: it.notes ?? '', source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')\n  });\n}\nconst code = fs.readFileSync(fileURLToPath(import.meta.url), 'utf8');\nfs.writeFileSync(outFile, JSON.stringify({ rows, meta: [\n  { label: 'score.mjs', value: code, type: 'code', lang: 'javascript' },\n  { label: 'Engine', value: 'compute() and breakEven() from the El Paso Development Fiscal Evaluator (EPS Envision El Paso model, FY2025), network resurfacing basis $75M / 2,383 centerline mi' },\n  { label: 'Input', value: path.basename(inFile) }\n] }, null, 1));\nconsole.log(`Scored ${rows.length} items -> ${outFile}`);\n",
+   "value": "// Scores City Plan Commission agenda items with the fiscal evaluator's own engine.\n// Usage: node score.mjs agendas.json scored.json\n// The engine (compute, breakEven, defaultAssumptions) is read from the evaluator source so both tools stay in step.\nimport fs from 'node:fs';\nimport vm from 'node:vm';\nimport path from 'node:path';\nimport { fileURLToPath } from 'node:url';\n\nconst here = path.dirname(fileURLToPath(import.meta.url));\nconst EVAL = path.join(here, '..', 'fiscal-evaluator', 'fiscal-evaluator.html');\nconst [inFile = path.join(here, 'data/agendas.json'), outFile = path.join(here, 'data/scored.json')] = process.argv.slice(2);\n\nconst html = fs.readFileSync(EVAL, 'utf8');\nconst a = html.indexOf('// ---- Fiscal engine'), b = html.indexOf('const $=id=>');\nif (a < 0 || b < 0) throw new Error('Could not find the fiscal engine in the evaluator source');\nconst ctx = {}; vm.createContext(ctx);\nvm.runInContext(html.slice(a, b) + '\\n;globalThis.E={compute,breakEven,defaultAssumptions};', ctx);\nconst { compute, breakEven, defaultAssumptions } = ctx.E;\nconst A = defaultAssumptions();\n// Alternative views. Lifecycle: headline minus full street replacement, annualized (public network value $3.6B / 2,383 lane mi / 60 yr).\n// Stress: lifecycle, plus every department cost fully allocated (variability 100%), plus taxable value at 90% of price.\nconst REPL_PER_LANE_MI = 3.6e9 / 2383, REPL_LIFE_YR = 60;\nfunction altNet(p, mode) {\n  const B = defaultAssumptions();\n  if (mode === 'stress') { B.depts.forEach(d => d.varb = 1); B.gfRate *= 0.9; }\n  const r = compute(p, B);\n  return { total: r.total - r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR, repl: r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR };\n}\n\n\n// Line-by-line breakdown for one view: operating (model as published, with resurfacing), lifecycle (adds replacement of new streets), stress.\nfunction detailFor(p) {\n  const out = {};\n  for (const mode of ['operating', 'lifecycle', 'stress']) {\n    const B = defaultAssumptions();\n    if (mode === 'stress') { B.depts.forEach(d => d.varb = 1); B.gfRate *= 0.9; }\n    const r = compute(p, B);\n    const dept = (names, sel) => B.depts.filter(d => sel(d)).reduce((s, d) => s + (d.nexus === 'res' ? r.resHours / B.resHours : r.svcHours / B.totalHours) * d.net * d.varb, 0);\n    const core = d => /^(Fire|Police|Public Health)$/.test(d.name);\n    const share = B.depts.filter(d => !core(d) && d.nexus === 'svc')[0].varb;\n    const repl = mode === 'operating' ? 0 : r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR;\n    let raw = 0; const L = (g, l, v, n) => { raw += v; return { g, l, v: Math.round(v), n: n || '' }; };\n    const lines = [\n      L('Revenue', 'General Fund property tax', r.gf.rev.property, `$${(r.value / 1e6).toFixed(2)}M taxable value at ${(B.gfRate).toFixed(4)} per $100${mode === 'stress' ? ' (stress: rate x 0.9)' : ''}`),\n      L('Revenue', 'General Fund sales tax', r.gf.rev.sales, `$${Math.round(r.taxable).toLocaleString('en-US')} taxable resident spending`),\n      L('Revenue', 'General Fund other revenue', r.gf.rev.other, `${Math.round(r.svcHours).toLocaleString('en-US')} service hours`),\n      L('Revenue', 'Sun Metro sales tax', r.sm.rev.sales, ''),\n      L('Revenue', 'Sun Metro other revenue', r.sm.rev.other, ''),\n      L('Cost', 'Police, Fire and Public Health', -dept(0, core), '100% variable with population in every view'),\n      L('Cost', 'Library', -B.depts.filter(d => d.nexus === 'res').reduce((s, d) => s + r.resHours / B.resHours * d.net * d.varb, 0), 'per resident'),\n      L('Cost', 'Other General Fund departments', -dept(0, d => !core(d) && d.nexus === 'svc'), `${Math.round(share * 100)}% treated as variable with population`),\n      L('Cost', 'Parks', -r.gf.exp.parks, `${B.parkAcresPer1000} acres per 1,000 residents`),\n      L('Cost', 'Street maintenance', -r.gf.exp.streets, `${r.laneMiles.toFixed(2)} new lane miles`),\n      L('Cost', 'Sun Metro service', -r.sm.exp.services, ''),\n      L('Cost', 'Street resurfacing', -r.life, `${r.clMiles.toFixed(2)} new centerline miles`),\n      L('Cost', 'Street replacement (annualized)', -repl, mode === 'operating' ? 'not charged in this view' : `${r.laneMiles.toFixed(2)} lane mi x $${Math.round(REPL_PER_LANE_MI).toLocaleString('en-US')} / ${REPL_LIFE_YR} yr`)\n    ];\n    out[mode] = { lines, total: Math.round(raw), inputs: { residents: Math.round(r.pop), value: Math.round(r.value), service_hours: Math.round(r.svcHours), lane_miles: +r.laneMiles.toFixed(2) } };\n  }\n  return out;\n}\n\nconst RES = ['sfd', 'sfa', 'mf'], COM = ['retail', 'office', 'ind', 'lodging'];\n// Break-even average home value under an alternative view: scale residential values until the view's net is zero.\nfunction beView(p, mode) {\n  const eff = k => (p.unitVal && +p.unitVal[k] > 0) ? +p.unitVal[k] : A.lu[k].value;\n  const units = RES.reduce((s, k) => s + (+p[k] || 0), 0); if (!(units > 0)) return null;\n  const valRes = RES.reduce((s, k) => s + (+p[k] || 0) * eff(k), 0);\n  const at = m => { const q = Object.assign({}, p, { unitVal: {} }); RES.forEach(k => q.unitVal[k] = eff(k) * m); return altNet(q, mode).total; };\n  if (at(0.02) >= 0) return Math.round(0.02 * valRes / units);\n  if (at(8) < 0) return null;\n  let lo = 0.02, hi = 8; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (at(m) >= 0) hi = m; else lo = m; }\n  return Math.round(hi * valRes / units);\n}\nconst NON_DEV = /minutes|waiver|sidewalk|extension|appeal|amendment to the code|text amendment|election|briefing|discussion/i;\nconst num = v => (v === '' || v == null || isNaN(+v)) ? null : +v;\n\nfunction score(it) {\n  const pr = it.program || {};\n  const units = RES.reduce((s, k) => s + (num(pr[k]) || 0), 0);\n  const sf = COM.reduce((s, k) => s + (num(pr[k]) || 0), 0);\n  const acres = num(it.acres);\n  const row = { units, nonres_sf: sf, net_annual: null, net_lifecycle: null, net_stress: null, be_lifecycle: null, be_stress: null, street_replacement: null, before_resurf: null, net_per_acre: null, breakeven_value: null, street_basis: '', missing: [] };\n  if (it.scorable === false || (!it.scorable && NON_DEV.test(it.type + ' ' + (it.title || '')))) { row.status = it.statusLabel || 'Not scored'; row.missing = [it.reason || 'Not a development proposal']; return row; }\n  if (!(acres > 0)) row.missing.push('site acreage');\n  if (!(units > 0 || sf > 0)) row.missing.push('units or floor area');\n  if (row.missing.length) { row.status = 'Needs input'; return row; }\n\n  const segs = Array.isArray(it.segs) ? it.segs : null;\n  let streetMode = 'uniform', basis = 'Assumed: 1.54 lane mi/acre (model average)';\n  if (it.privateStreets || it.noNewStreets) { streetMode = 'actual'; basis = it.privateStreets ? 'Private streets: no City cost' : 'No new public streets'; }\n  else if (segs && segs.length) { streetMode = 'actual'; basis = 'From plat: ' + segs.map(s => `${s.len} ft ${s.type}`).join(', '); }\n  else if (!/subdivision|plat/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }\n  const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: Object.assign({}, it.existingBuildings ? { mf: 82426 } : {}, it.unitVal || {}) };\n  RES.concat(COM).forEach(k => p[k] = num(pr[k]) || 0);\n  const r = compute(p, A);\n  const be = units > 0 ? breakEven(p, A) : null;\n  const lc = altNet(p, 'lifecycle'), st = altNet(p, 'stress');\n  Object.assign(row, {\n    status: r.total >= 0 ? 'Net positive' : 'Net negative',\n    net_annual: Math.round(r.total), net_lifecycle: Math.round(lc.total), net_stress: Math.round(st.total), be_lifecycle: beView(p, 'lifecycle'), be_stress: beView(p, 'stress'), street_replacement: Math.round(lc.repl), before_resurf: Math.round(r.totalOp), net_per_acre: Math.round(r.perAcreNet),\n    gf_net: Math.round(r.gf.net), sm_net: Math.round(r.sm.net), resurfacing: Math.round(r.life),\n    lane_miles: +r.laneMiles.toFixed(3), detail: detailFor(p), breakeven_value: be && be.avg ? Math.round(be.avg) : null, street_basis: basis\n  });\n  if (/^Assumed/.test(basis)) row.missing.push('street lengths (assumed)');\n  return row;\n}\n\nconst src = JSON.parse(fs.readFileSync(inFile, 'utf8'));\nconst rows = [];\nfor (const m of src.meetings) for (const it of m.items) {\n  const s = score(it);\n  rows.push({\n    meeting: m.date, item: it.item ?? '', case_no: it.case ?? '', type: it.type ?? '', title: it.title ?? '', location: it.location ?? '',\n    district: it.district ?? '', acres: num(it.acres), zone_from: it.zoneFrom ?? '', zone_to: it.zoneTo ?? '', staff_rec: it.staffRec ?? '',\n    outcome: it.outcome ?? '', notes: it.notes ?? '', source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')\n  });\n}\nconst code = fs.readFileSync(fileURLToPath(import.meta.url), 'utf8');\nfs.writeFileSync(outFile, JSON.stringify({ rows, meta: [\n  { label: 'score.mjs', value: code, type: 'code', lang: 'javascript' },\n  { label: 'Engine', value: 'compute() and breakEven() from the El Paso Development Fiscal Evaluator (EPS Envision El Paso model, FY2025), network resurfacing basis $75M / 2,383 centerline mi' },\n  { label: 'Input', value: path.basename(inFile) }\n] }, null, 1));\nconsole.log(`Scored ${rows.length} items -> ${outFile}`);\n",
    "type": "code",
    "lang": "javascript"
   },

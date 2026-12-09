@@ -138,7 +138,7 @@
      },
      "noNewStreets": true,
      "staffRec": "Approval with condition (no office warehouse)",
-     "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at the model default $230k per apartment (GEPAR multi-family median, Nov 2026, only 8 sales)."
+     "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at $134,350 per new apartment (median per unit, MLS multifamily buildings built 2010 or later, 95 sales)."
     }
    ]
   },

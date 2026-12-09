@@ -43,7 +43,7 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var
 <select class="dash-select" id="viewSel" aria-label="Fiscal view"><option value="lifecycle" selected>Lifecycle (default)</option><option value="operating">Operating only</option><option value="stress">Stress</option></select></div>
 <p class="sub" id="v-lifecycle" style="max-width:80ch;margin:0 0 12px"><b>Lifecycle:</b> the fiscal model's operating revenue minus service cost, minus street resurfacing, minus the full replacement of any new public streets over their life.</p>
 <p class="sub" id="v-operating" style="max-width:80ch;margin:0 0 12px" hidden><b>Operating only:</b> the fiscal model as published. It resurfaces new streets but never pays to rebuild them, so it is the optimistic end of the range.</p>
-<p class="sub" id="v-stress" style="max-width:80ch;margin:0 0 12px" hidden><b>Stress:</b> the lifecycle view with every department's cost fully scaled to population and taxable value at 90% of price.</p>
+<p class="sub" id="v-stress" style="max-width:80ch;margin:0 0 12px" hidden><b>Stress:</b> the lifecycle view with two harsher assumptions: every General Fund department's cost grows fully with population (the model treats only Police, Fire, Public Health and Library that way, and about a quarter of the rest), and property tax is taken at 90% of market value (to allow for caps and exemptions).</p>
 <div class="kpis" id="kpis">
 <div class="kpi"><div class="n" data-draw="k_items">—</div><div class="l">Items on the agenda</div></div>
 <div class="kpi"><div class="n" data-draw="k_scored">—</div><div class="l">Scored with the fiscal model</div></div>
@@ -61,6 +61,10 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var
 <tbody data-draw="rows"></tbody>
 </table>
 </div>
+
+<h2 id="detail-h">Where one proposal's number comes from</h2>
+<p class="sub" style="max-width:80ch;margin:0 0 8px">Pick a proposal, or click a row above. Each line is per year, in all three views, so you can see which assumption moves the result.</p>
+<div data-draw="detail" data-source="scored">—</div>
 
 <h2 id="optimism-h">Where the operating view is optimistic</h2>
 <ul class="sub" style="max-width:80ch;margin:0;padding-left:20px;line-height:1.5">
@@ -139,7 +143,7 @@ dash.draw('head',(th)=>{
 dash.draw('rows',(tb)=>{const d=dash.data('scored');
  if(d.status!=='ok'){tb.replaceChildren();return}
  // Only items with a fiscal result are listed; not-scored, ETJ and needs-input items stay in agendas.json and in the counts above.
- tb.replaceChildren(...d.data.filter(r=>has(r,F[VIEW])).map(r=>{const tr=document.createElement('tr');
+ tb.replaceChildren(...d.data.filter(r=>has(r,F[VIEW])).map(r=>{const tr=document.createElement('tr');tr.dataset.case=r.case_no;tr.style.cursor='pointer';
   const c=(t,cls)=>{const td=document.createElement('td');if(cls)td.className=cls;td.textContent=t;return td};
   const prop=document.createElement('td');
   const b=document.createElement('div');b.textContent=r.title||r.type;
@@ -153,10 +157,41 @@ dash.draw('rows',(tb)=>{const d=dash.data('scored');
    c(hasN?usd(nv):'—','num'),c(has(r,BE[VIEW])?usd0(+r[BE[VIEW]]):'—','num'),note);
   return tr}))});
 dash.draw('foot',(el)=>{const d=dash.data('scored');el.textContent=d.status==='ok'&&d.data.length?'Meetings '+[...new Set(d.data.map(r=>r.meeting))].join(', ')+'. Agenda source: City of El Paso Legistar. Scored by the fiscal evaluator model.':'—'});
+let SEL=null;
+const money=v=>(v<0?'−$':'$')+Math.abs(Math.round(v)).toLocaleString('en-US');
+dash.draw('detail',(el)=>{const d=dash.data('scored');if(d.status!=='ok'){el.textContent='—';return}
+ const rows=d.data.filter(r=>r.detail);if(!rows.length){el.textContent='No scored items yet.';return}
+ if(!SEL||!rows.find(r=>r.case_no===SEL))SEL=rows[0].case_no;
+ const r=rows.find(x=>x.case_no===SEL),D=r.detail,V=['operating','lifecycle','stress'],VN={operating:'Operating only',lifecycle:'Lifecycle',stress:'Stress'};
+ const wrap=document.createElement('div');
+ const lab=document.createElement('label');lab.textContent='Proposal ';lab.style.fontWeight='500';
+ const s=document.createElement('select');s.className='dash-select';s.setAttribute('aria-label','Proposal');
+ rows.forEach(x=>{const o=document.createElement('option');o.value=x.case_no;o.textContent=x.title+' ('+x.meeting+')';if(x.case_no===SEL)o.selected=true;s.append(o)});
+ s.addEventListener('change',()=>{SEL=s.value;dash.draw('detail')});lab.append(s);wrap.append(lab);
+ const inp=D.lifecycle.inputs;const info=document.createElement('p');info.className='sub';info.style.maxWidth='80ch';
+ info.textContent=`${r.units?r.units+' homes, ':''}${inp.residents.toLocaleString('en-US')} new residents, ${money(inp.value)} taxable value, ${inp.service_hours.toLocaleString('en-US')} service hours a year, ${inp.lane_miles} new public lane miles.`;wrap.append(info);
+ const tbl=document.createElement('table');const th=document.createElement('thead');const hr=document.createElement('tr');
+ [['Line',''],['Notes (selected view)',''],...V.map(v=>[VN[v],'num'])].forEach(([t,c])=>{const h=document.createElement('th');if(c)h.className=c;h.textContent=t;hr.append(h)});th.append(hr);tbl.append(th);
+ const tb=document.createElement('tbody');
+ const addRow=(label,vals,note,bold)=>{const tr=document.createElement('tr');const a=document.createElement('td');a.textContent=label;const n=document.createElement('td');n.className='sub';n.textContent=note||'';tr.append(a,n);
+  V.forEach(v=>{const c=document.createElement('td');c.className='num';c.textContent=money(vals[v]);if(bold||v===VIEW)c.style.fontWeight=bold?'600':'500';if(v===VIEW)c.style.background='var(--color-panel)';tr.append(c)});
+  if(bold)a.style.fontWeight='600';tb.append(tr)};
+ const L=D.operating.lines;
+ ['Revenue','Cost'].forEach(g=>{
+  L.forEach((ln,i)=>{if(ln.g!==g)return;const vals={};V.forEach(v=>vals[v]=D[v].lines[i].v);if(V.every(v=>vals[v]===0))return;addRow(ln.l,vals,D[VIEW].lines[i].n)});
+  const tot={};V.forEach(v=>tot[v]=D[v].lines.filter(x=>x.g===g).reduce((a,x)=>a+x.v,0));addRow(g==='Revenue'?'Total revenue':'Total cost',tot,'',true)});
+ const net={};V.forEach(v=>net[v]=D[v].total);addRow('Net per year to the City',net,'',true);
+ tbl.append(tb);const sc=document.createElement('div');sc.className='scroll';sc.append(tbl);wrap.append(sc);
+ const diffs=L.map((ln,i)=>({l:ln.l,x:D.stress.lines[i].v-D.operating.lines[i].v})).filter(o=>Math.abs(o.x)>=1).sort((a,b)=>Math.abs(b.x)-Math.abs(a.x));
+ const why=document.createElement('p');why.className='sub';why.style.maxWidth='80ch';
+ why.textContent=diffs.length?`Stress minus operating is ${money(D.stress.total-D.operating.total)}. Largest changes: ${diffs.slice(0,3).map(o=>o.l+' '+money(o.x)).join('; ')}.`:'Stress and operating give the same result for this proposal.';wrap.append(why);
+ el.replaceChildren(wrap)});
+const itemsTbl=document.getElementById('items');
+if(itemsTbl)itemsTbl.addEventListener('click',e=>{const tr=e.target.closest('tr[data-case]');if(!tr)return;SEL=tr.dataset.case;dash.draw('detail');const h=document.getElementById('detail-h');if(h)h.scrollIntoView({behavior:'smooth'})});
 const sel=document.getElementById('viewSel');
 sel.addEventListener('change',()=>{VIEW=sel.value;
  ['lifecycle','operating','stress'].forEach(k=>{const p=document.getElementById('v-'+k);if(p)p.hidden=(k!==VIEW)});
- ['k_net','lede','bars','head','rows'].forEach(n=>dash.draw(n))});
+ ['k_net','lede','bars','head','rows','detail'].forEach(n=>dash.draw(n))});
 __runDraws();
 }
 </script>
