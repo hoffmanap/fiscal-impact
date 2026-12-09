@@ -166,19 +166,21 @@
      "scorable": false,
      "statusLabel": "Outside city (ETJ)",
      "reason": "Outside city limits: no City tax revenue unless annexed",
-     "notes": "Property lies in the ETJ."
+     "notes": "Property lies in the ETJ.",
+     "staffRec": "Approval; approve exception waiving 1 ft of sidewalk along Cevallia Ave"
     },
     {
      "item": "3",
      "case": "SUSU26-00059",
      "type": "Major combination",
      "title": "The Wilkie",
-     "location": "West of Paisano and North of Doniphan Dr.",
+     "location": "South of I-10 and East of Doniphan Dr.",
      "district": "1",
      "zoneFrom": "M-2",
      "source": "BC-2672",
      "acres": 7.75,
-     "notes": "One industrial lot on 7.75 ac. Staff report gives no building area, so industrial square footage is needed to score."
+     "notes": "One industrial lot on 7.75 ac. Staff report gives no building area, so industrial square footage is needed to score.",
+     "staffRec": "Approval (revised staff report 11/4); approve exceptions waiving 6 ft additional ROW, 5 ft parkway and 1 ft sidewalk along Doniphan Dr."
     },
     {
      "item": "4",
@@ -186,7 +188,8 @@
      "type": "ROW dedication",
      "title": "Loma Real Avenue",
      "scorable": false,
-     "reason": "Right-of-way dedication, no development"
+     "reason": "Right-of-way dedication, no development",
+     "staffRec": "Recommend approval with condition (to City Council; condition is to be satisfied prior to Council approval)"
     },
     {
      "item": "5",
@@ -198,7 +201,8 @@
      "zoneFrom": "M-1",
      "source": "BC-2674",
      "acres": 529.82,
-     "notes": "City-owned 529.82 ac replatted into 3 industrial lots. No building area given, and City-owned land pays no property tax until sold."
+     "notes": "City-owned 529.82 ac replatted into 3 industrial lots. No building area given, and City-owned land pays no property tax until sold.",
+     "staffRec": "Approval; approve exceptions for block perimeter over 2,400 ft and waiving 2 ft sidewalk and 0.5 ft planter strip along Global Reach Dr."
     },
     {
      "item": "6",
@@ -217,7 +221,8 @@
       "sfd": 372000
      },
      "noNewStreets": true,
-     "notes": "Replat of Tracts 15 and 16 into 2 single-family lots on existing Emory Rd (right-of-way and sidewalk waived). Home value uses Upper West Side median; area match is an assumption."
+     "notes": "Replat of Tracts 15 and 16 into 2 single-family lots on existing Emory Rd (staff supports waiving 4 ft of right-of-way but recommends denying the sidewalk waiver). Home value uses Upper West Side median; area match is an assumption.",
+     "staffRec": "Approval; approve exceptions for 270-ft panhandle lot and waiving 4 ft ROW along Emory Rd.; DENY exception to waive 5-ft sidewalk along Emory Rd."
     },
     {
      "item": "7",
@@ -225,7 +230,8 @@
      "type": "Special permit",
      "title": "4565 Loma Linda Cir.",
      "scorable": false,
-     "reason": "Setback reduction on an existing home, no new development"
+     "reason": "Setback reduction on an existing home, no new development",
+     "staffRec": "Denial (inconsistent with Plan El Paso); side street setback 10 ft required vs 1.5 ft proposed for a porch/balcony built in 2021"
     },
     {
      "item": "8",

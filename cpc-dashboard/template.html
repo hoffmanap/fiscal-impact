@@ -138,7 +138,8 @@ dash.draw('head',(th)=>{
  th.replaceChildren(tr)});
 dash.draw('rows',(tb)=>{const d=dash.data('scored');
  if(d.status!=='ok'){tb.replaceChildren();return}
- tb.replaceChildren(...d.data.filter(r=>r.status!=='Not scored').map(r=>{const tr=document.createElement('tr');
+ // Only items with a fiscal result are listed; not-scored, ETJ and needs-input items stay in agendas.json and in the counts above.
+ tb.replaceChildren(...d.data.filter(r=>has(r,F[VIEW])).map(r=>{const tr=document.createElement('tr');
   const c=(t,cls)=>{const td=document.createElement('td');if(cls)td.className=cls;td.textContent=t;return td};
   const prop=document.createElement('td');
   const b=document.createElement('div');b.textContent=r.title||r.type;
