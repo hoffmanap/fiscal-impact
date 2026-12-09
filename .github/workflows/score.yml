@@ -1,0 +1,29 @@
+name: Score agenda items
+# Re-scores every item in cpc-dashboard/data/agendas.json and rebuilds the dashboard.
+# Runs whenever agendas.json, the evaluator or the scorer change, or on demand.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cpc-dashboard/data/agendas.json'
+      - 'cpc-dashboard/score.mjs'
+      - 'cpc-dashboard/template.html'
+      - 'fiscal-evaluator/fiscal-evaluator.html'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node cpc-dashboard/score.mjs
+      - run: node cpc-dashboard/build.mjs
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cpc-dashboard/data/scored.json cpc-dashboard/cpc-dashboard.html
+          git diff --cached --quiet || (git commit -m "Re-score agenda items" && git push)

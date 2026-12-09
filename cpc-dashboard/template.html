@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>City Plan Commission Fiscal Dashboard</title>
+<style>
+:root{color-scheme:light dark;--color-fg:light-dark(#1f2328,#e8eaed);--color-fg-muted:light-dark(#5b636c,#a3abb4);--color-bg:light-dark(#f6f6f4,#14171a);--color-panel:light-dark(#fff,#1d2125);--color-border-line:light-dark(#d9dcdf,#343a40);--color-ok:light-dark(#1a7a3f,#5cc489);--color-warn:light-dark(#9a6400,#e0b04f);--color-bad:light-dark(#b4372f,#f07f74);--font-anthropic-sans:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--font-anthropic-serif:Georgia,"Times New Roman",serif;--cds-font-size-heading:20px;--cds-font-weight-medium:600;--cds-gap-md:12px;--cds-pad-lg:16px;--cds-radius:8px;--cds-chart-axis:light-dark(#9aa1a8,#59616a)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var(--font-anthropic-sans);overflow-x:clip}
+.dash-select{font:inherit;font-size:16px;min-height:44px;padding:6px 12px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);background:var(--color-panel);color:var(--color-fg)}
+.dash-select:focus-visible{outline:2px solid var(--color-ok);outline-offset:2px}
+.cp{max-width:1180px;margin:0 auto;padding:clamp(16px,3vw,32px);font-family:var(--font-anthropic-sans);color:var(--color-fg)}
+.cp h1{font-family:var(--font-anthropic-serif);font-weight:400;font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 8px;text-wrap:balance}
+.cp .lede{font-size:17px;color:var(--color-fg-muted);margin:0 0 20px;max-width:70ch}
+.cp h2{font-size:var(--cds-font-size-heading);font-weight:var(--cds-font-weight-medium);margin:28px 0 10px}
+.cp .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:var(--cds-gap-md);margin-bottom:8px}
+.cp .kpi{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
+.cp .kpi .n{font-family:var(--font-anthropic-serif);font-size:clamp(24px,3vw,32px);line-height:1.1;font-variant-numeric:tabular-nums}
+.cp .kpi .l{font-size:13px;color:var(--color-fg-muted);margin-top:4px}
+.cp .view{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:0 0 6px}
+.cp .view label{font-size:14px;font-weight:var(--cds-font-weight-medium)}
+.cp .scroll{overflow-x:auto}
+.cp table{border-collapse:collapse;width:100%;font-size:14px}
+.cp th{text-align:left;font-weight:var(--cds-font-weight-medium);font-size:13px;color:var(--color-fg-muted);padding:8px 10px;border-bottom:1px solid var(--color-border-line);white-space:nowrap}
+.cp td{padding:10px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.cp td.num,.cp th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.cp .pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;border:1px solid var(--color-border-line);white-space:nowrap}
+.cp .pill.pos{color:var(--color-ok)}.cp .pill.neg{color:var(--color-bad)}.cp .pill.need{color:var(--color-warn)}
+.cp .sub{font-size:13px;color:var(--color-fg-muted)}
+.cp .bars{display:grid;gap:10px}
+.cp .brow{display:grid;grid-template-columns:minmax(120px,240px) minmax(0,1fr) 110px;gap:12px;align-items:center}
+.cp .track{position:relative;height:22px;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:4px}
+.cp .mid{position:absolute;left:50%;top:0;bottom:0;border-left:1px solid var(--cds-chart-axis)}
+.cp .fill{position:absolute;top:2px;bottom:2px;border-radius:2px}
+.cp details{margin-top:24px;font-size:14px;color:var(--color-fg-muted)}
+.cp details p{max-width:75ch;margin:8px 0}
+.cp .foot{margin-top:20px;font-size:13px;color:var(--color-fg-muted)}
+@media(max-width:600px){.cp .brow{grid-template-columns:1fr 90px}.cp .brow .track{grid-column:1/-1;order:3}}
+@media print{body{background:#fff}.cp .view{display:none}}
+</style></head><body>
+<div class="cp" id="cpc">
+<h1 id="title">City Plan Commission agenda: fiscal impact of each proposal</h1>
+<p class="lede"><span data-draw="lede">—</span></p>
+<div class="view"><label for="viewSel">View</label>
+<select class="dash-select" id="viewSel" aria-label="Fiscal view"><option value="lifecycle" selected>Lifecycle (default)</option><option value="operating">Operating only</option><option value="stress">Stress</option></select></div>
+<p class="sub" id="v-lifecycle" style="max-width:80ch;margin:0 0 12px"><b>Lifecycle:</b> the fiscal model's operating revenue minus service cost, minus street resurfacing, minus the full replacement of any new public streets over their life.</p>
+<p class="sub" id="v-operating" style="max-width:80ch;margin:0 0 12px" hidden><b>Operating only:</b> the fiscal model as published. It resurfaces new streets but never pays to rebuild them, so it is the optimistic end of the range.</p>
+<p class="sub" id="v-stress" style="max-width:80ch;margin:0 0 12px" hidden><b>Stress:</b> the lifecycle view with every department's cost fully scaled to population and taxable value at 90% of price.</p>
+<div class="kpis" id="kpis">
+<div class="kpi"><div class="n" data-draw="k_items">—</div><div class="l">Items on the agenda</div></div>
+<div class="kpi"><div class="n" data-draw="k_scored">—</div><div class="l">Scored with the fiscal model</div></div>
+<div class="kpi"><div class="n" data-draw="k_net">—</div><div class="l">Combined net per year, scored items</div></div>
+<div class="kpi"><div class="n" data-draw="k_need">—</div><div class="l">Waiting on a staff report</div></div>
+</div>
+
+<h2 id="bars-h">Net annual impact to the City</h2>
+<div class="bars" data-draw="bars" role="img" aria-label="Bar chart of annual net fiscal impact for each scored agenda item">—</div>
+
+<h2 id="items-h">Every agenda item</h2>
+<div class="scroll">
+<table id="items">
+<thead data-draw="head"></thead>
+<tbody data-draw="rows"></tbody>
+</table>
+</div>
+
+<h2 id="optimism-h">Where the operating view is optimistic</h2>
+<ul class="sub" style="max-width:80ch;margin:0;padding-left:20px;line-height:1.5">
+<li><b>Streets are resurfaced but never rebuilt.</b> The City values its street network at $3.6 billion (City Streets &amp; Maintenance page). Spread over 2,383 lane miles and a 60-year life, replacement costs about $25,000 a lane mile a year. The lifecycle view charges that to new public streets, which is what removes nearly all of Golden Valley Estates' gain.</li>
+<li><b>Service costs.</b> The model scales police, fire, health and library fully with population but only a quarter of other departments, about 80% of the budget. The stress view treats every department as fully variable.</li>
+<li><b>Taxable value.</b> The model taxes the full sale price. Homestead caps, exemptions and freezes mean assessed values often sit below and lag market. The stress view uses 90%, which is an assumption.</li>
+<li><b>Tax rate.</b> The model uses the FY2025 rate of $0.7615 per $100 (general fund plus debt). The adopted FY2027 rate is $0.798, so revenue is slightly understated.</li>
+<li><b>Not modeled.</b> New fire stations, parks, libraries and police facilities and the debt to build them; replacing sidewalks, signals and street lights. Water, sewer and drainage sit with El Paso Water rather than the general fund.</li>
+<li><b>Apartment value.</b> The $230,000 multi-family median comes from only 8 sales and probably reflects whole buildings, not single units. The break-even column shows how low the apartment value can go before the result turns negative.</li>
+</ul>
+<details><summary>How the numbers are worked out</summary>
+<p>Each item runs through the same engine as the El Paso Development Fiscal Evaluator, which replicates the EPS Envision El Paso fiscal model (FY2025): General Fund plus Sun Metro, stabilized annual figures, using a $274,951 value for single-family homes and $230,000 per apartment. The home value is the Greater El Paso Association of Realtors year-to-date residential median through November 2026 for the six in-city areas (5,364 closed sales; MLS data updated 12/08/26). It covers all residential sales, not new construction only, so new homes may sell for more. The $230,000 apartment value is the original model default; the in-city multi-family median is $193,000 (79 sales), but that is a price per sale, probably per whole building, so it is not used as a per-apartment value. The two Upper Valley plats use the Upper West Side year-to-date residential median of $372,000 (890 sales) instead. Year-to-date residential medians through November 2026 for other areas: Lower West Side $390,000 (497 sales), Lower Valley $246,950 (400), North East $239,725 (1,272), Upper East $235,000 (730), Central $194,000 (287).</p>
+<p>Net per year is revenue minus service cost, minus street resurfacing at the citywide average of $75M a year over 2,383 centerline miles (about $31,500 a mile). Break-even home value is the average home value at which the selected view reaches zero.</p>
+<p>Streets: where a plat is available, lengths and pavement widths come from it (scaled off the drawing where the plat does not print them). A replat on existing streets is scored with no new public streets. Items outside city limits, minutes, utility lots and right-of-way vacations are not scored. Items whose staff report has not been collected show as needing input; nothing is guessed.</p>
+</details>
+<p class="foot" data-draw="foot">—</p>
+</div>
+<script>
+{
+// Minimal stand-in for the dashboard runtime so the page works as a single file with its data embedded.
+const ROWS=__DATA__;
+const calcs={},draws={},cache={};
+window.d3={utcFormat:()=>d=>d.toLocaleDateString('en-US',{timeZone:'UTC',month:'long',day:'numeric',year:'numeric'})};
+window.dash={
+ calc(id,o){calcs[id]=o;delete cache[id]},
+ data(id){if(id==='scored')return{status:'ok',data:ROWS};
+  if(calcs[id]){if(!cache[id])cache[id]=calcs[id].fn(ROWS);return{status:'ok',data:cache[id]}}
+  return{status:'missing',data:[]}},
+ draw(name,fn){if(fn){draws[name]=fn;return}
+  document.querySelectorAll('[data-draw="'+name+'"]').forEach(el=>draws[name]&&draws[name](el))}
+};
+window.__runDraws=()=>Object.keys(draws).forEach(n=>dash.draw(n));
+}
+</script>
+<script>
+{
+const usd=v=>(v<0?'−$':'+$')+Math.abs(Math.round(v)).toLocaleString('en-US');
+const usd0=v=>'$'+Math.round(v).toLocaleString('en-US');
+let VIEW='lifecycle';
+const F={lifecycle:'net_lifecycle',operating:'net_annual',stress:'net_stress'};
+const BE={lifecycle:'be_lifecycle',operating:'breakeven_value',stress:'be_stress'};
+const TF={lifecycle:'net_lifecycle',operating:'net_operating',stress:'net_stress'};
+const has=(r,k)=>r[k]!==''&&r[k]!=null;
+dash.calc('totals',{title:'Agenda totals',inputs:['scored'],
+ fn:(scored0)=>{const scored=scored0.filter(r=>r.status!=='Not scored');const sum=k=>scored.reduce((s,r)=>s+(r[k]!==''&&r[k]!=null?+r[k]:0),0);
+  return [{items:scored.length,
+  scored:scored.filter(r=>r.net_annual!=null&&r.net_annual!=='').length,
+  need:scored.filter(r=>r.status==='Needs input').length,
+  net_lifecycle:sum('net_lifecycle'),net_operating:sum('net_annual'),net_stress:sum('net_stress'),
+  meeting:(scored[0]||{}).meeting||'',nmeet:new Set(scored.map(r=>r.meeting)).size}]}});
+const ok=(id)=>{const d=dash.data(id);return d.status==='ok'?d.data:null};
+const put=(name,fn)=>dash.draw(name,(el)=>{const t=ok('totals');el.textContent=t&&t.length?fn(t[0]):'—'});
+put('k_items',t=>t.items);put('k_scored',t=>t.scored);put('k_need',t=>t.need);
+dash.draw('k_net',(el)=>{const t=ok('totals');el.textContent=t&&t.length?usd(t[0][TF[VIEW]]):'—'});
+dash.draw('lede',(el)=>{const t=ok('totals');if(!t||!t.length){el.textContent='—';return}const r=t[0];
+ el.textContent=`${r.scored} of ${r.items} development items across ${r.nmeet} meeting${r.nmeet===1?'':'s'} could be scored so far, for a combined net of ${usd(r[TF[VIEW]])} a year to the City. ${r.need} more ${r.need===1?'is':'are'} waiting on a staff report with acreage and unit counts.`});
+dash.draw('bars',(el)=>{const d=dash.data('scored');
+ const rows=(d.status==='ok'?d.data:[]).filter(r=>has(r,F[VIEW]));
+ if(!rows.length){el.textContent='No scored items yet.';return}
+ const max=Math.max(...rows.map(r=>Math.abs(+r[F[VIEW]])),1);
+ el.replaceChildren(...rows.map(r=>{const v=+r[F[VIEW]],w=Math.abs(v)/max*50;
+  const row=document.createElement('div');row.className='brow';
+  const a=document.createElement('div');a.textContent=r.title;
+  const tr=document.createElement('div');tr.className='track';
+  const mid=document.createElement('div');mid.className='mid';
+  const f=document.createElement('div');f.className='fill';f.style.width=w+'%';f.style.left=(v>=0?50:50-w)+'%';
+  f.style.background=v>=0?'var(--color-ok)':'var(--color-bad)';
+  tr.append(mid,f);
+  const n=document.createElement('div');n.style.textAlign='right';n.style.fontVariantNumeric='tabular-nums';n.textContent=usd(v);
+  row.append(a,tr,n);return row}))});
+dash.draw('head',(th)=>{
+ const cols=[['meeting','Meeting',''],['title','Proposal',''],['acres','Acres','num'],['units','Homes','num'],['status','Result',''],[F[VIEW],'Net per year','num'],[BE[VIEW],'Break-even home value','num'],['street_basis','Streets and notes','']];
+ const tr=document.createElement('tr');
+ cols.forEach(([f,t,c])=>{const h=document.createElement('th');if(c)h.className=c;h.textContent=t;tr.append(h)});
+ th.replaceChildren(tr)});
+dash.draw('rows',(tb)=>{const d=dash.data('scored');
+ if(d.status!=='ok'){tb.replaceChildren();return}
+ tb.replaceChildren(...d.data.filter(r=>r.status!=='Not scored').map(r=>{const tr=document.createElement('tr');
+  const c=(t,cls)=>{const td=document.createElement('td');if(cls)td.className=cls;td.textContent=t;return td};
+  const prop=document.createElement('td');
+  const b=document.createElement('div');b.textContent=r.title||r.type;
+  const s=document.createElement('div');s.className='sub';s.textContent=[r.case_no,r.type,r.location,r.district&&r.district!=='ETJ'?'District '+r.district:(r.district||'')].filter(Boolean).join(' · ');
+  prop.append(b,s);
+  const hasN=has(r,F[VIEW]);const nv=hasN?+r[F[VIEW]]:null;
+  const label=hasN?(nv>=0?'Net positive':'Net negative'):r.status;
+  const st=document.createElement('td');const p=document.createElement('span');p.className='pill '+(label==='Net positive'?'pos':label==='Net negative'?'neg':label==='Needs input'?'need':'');p.textContent=label;st.append(p);
+  const note=document.createElement('td');note.className='sub';note.textContent=(hasN?[r.street_basis,r.notes]:[r.notes||r.missing]).filter(Boolean).join(' \u00b7 ');
+  tr.append(c(r.meeting),prop,c(r.acres?(+r.acres).toLocaleString('en-US',{maximumFractionDigits:2}):'—','num'),c(r.units?r.units:'—','num'),st,
+   c(hasN?usd(nv):'—','num'),c(has(r,BE[VIEW])?usd0(+r[BE[VIEW]]):'—','num'),note);
+  return tr}))});
+dash.draw('foot',(el)=>{const d=dash.data('scored');el.textContent=d.status==='ok'&&d.data.length?'Meetings '+[...new Set(d.data.map(r=>r.meeting))].join(', ')+'. Agenda source: City of El Paso Legistar. Scored by the fiscal evaluator model.':'—'});
+const sel=document.getElementById('viewSel');
+sel.addEventListener('change',()=>{VIEW=sel.value;
+ ['lifecycle','operating','stress'].forEach(k=>{const p=document.getElementById('v-'+k);if(p)p.hidden=(k!==VIEW)});
+ ['k_net','lede','bars','head','rows'].forEach(n=>dash.draw(n))});
+__runDraws();
+}
+</script>
+</body></html>

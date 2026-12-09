@@ -1,0 +1,241 @@
+{
+ "meetings": [
+  {
+   "date": "2026-12-03",
+   "agendaUrl": "https://elpasotexas.legistar.com/View.ashx?M=A&ID=1468197&GUID=D25AA9B5-FC55-4DF5-B761-F708B70000E9",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2769",
+     "type": "Minutes",
+     "title": "CPC minutes for November 19, 2026",
+     "scorable": false
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00073",
+     "type": "Major combination",
+     "title": "Sun Ridge Pond",
+     "location": "South of Montwood Blvd. and East of Sun Fire Blvd.",
+     "district": "5",
+     "zoneFrom": "R-5/sp",
+     "source": "BC-2770",
+     "owner": "Walnut Creek, LLC"
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00075",
+     "type": "Major combination",
+     "title": "O'Shea Estates",
+     "location": "North of Montana Ave. and West of O'Shea Dr.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "source": "Staff report/plat uploaded 12/8",
+     "acres": 7.99,
+     "scorable": false,
+     "notes": "Outside city limits (ETJ): no City property tax or sales tax, so City fiscal model does not apply unless annexed. Plat shows 3 non-residential lots + pond; file name suggests apartments; no unit count given.",
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed"
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00063",
+     "type": "Major combination",
+     "title": "Avila Barrio Subdivision",
+     "location": "West of Doniphan Dr. and South of Mesa St",
+     "district": "1",
+     "zoneFrom": "R-1",
+     "source": "Staff report/plat uploaded 12/8",
+     "acres": 0.8319,
+     "program": {
+      "sfd": 2
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 425 Sunset Ave into 2 residential lots (0.41 ac each). Fronts existing Caseta Rd and Sunset Dr; only ROW dedication, no new streets. If the parcel already holds a house, net new homes is 1. Scored at $372,000 per home: GEPAR year-to-date (through Nov 2026) residential median for the Upper West Side (890 sales), the area matched to this Upper Valley site.",
+     "unitVal": {
+      "sfd": 372000
+     }
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00064",
+     "type": "Major combination",
+     "title": "Golden Valley Estates (postponed from 11/19)",
+     "location": "South of Gomez Rd. and East of Westside Dr.",
+     "district": "1",
+     "zoneFrom": "R-1",
+     "source": "Staff report/plat uploaded 12/8",
+     "acres": 20.223,
+     "program": {
+      "sfd": 60
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 1200,
+       "width": 39
+      },
+      {
+       "type": "street",
+       "len": 2010,
+       "width": 32
+      }
+     ],
+     "notes": "Preliminary plat, 60 residential lots, 20.223 ac, R-1. Street lengths scaled from plat: ~1,200 ft spine (72 ft ROW, 2x19.5 ft lanes) plus ~2,010 ft of 45-50 ft ROW cross streets/cul-de-sacs (32 ft pavement). Plat does not say public or private; scored as City-maintained public streets. Scored at $372,000 per home: GEPAR year-to-date (through Nov 2026) residential median for the Upper West Side (890 sales), the area matched to this Upper Valley site.",
+     "unitVal": {
+      "sfd": 372000
+     }
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00051",
+     "type": "Major combination",
+     "title": "John T. Hickerson Water Reclamation Facility",
+     "location": "North of Executive Center Blvd. and West of I-10",
+     "district": "8",
+     "zoneFrom": "M-3",
+     "source": "BC-2771",
+     "scorable": false
+    },
+    {
+     "item": "7",
+     "case": "SUSU26-00071",
+     "type": "Major combination",
+     "title": "Iron Pointe Unit One",
+     "location": "North of Montana Ave. and East of Global Reach Dr.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "source": "BC-2772",
+     "scorable": false,
+     "notes": "Outside city limits (ETJ): City fiscal model does not apply unless annexed. Staff report not yet received.",
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed"
+    },
+    {
+     "item": "8",
+     "case": "SURW26-00015",
+     "type": "ROW vacation",
+     "title": "108 E. Mills Ave",
+     "location": "108 E. Mills Ave.",
+     "district": "8",
+     "zoneFrom": "C-5/H",
+     "source": "BC-2773",
+     "scorable": false
+    },
+    {
+     "item": "9",
+     "case": "PZRZ26-00020",
+     "type": "Rezoning",
+     "title": "4021 Hercules Ave. and 8327 Mercury St. (vacant; proposed apartments)",
+     "location": "4021 Hercules Ave. and 8327 Mercury St.",
+     "district": "2",
+     "zoneFrom": "R-4",
+     "zoneTo": "A-3/O",
+     "source": "Staff report BC-2768 uploaded 12/8",
+     "acres": 3.6,
+     "program": {
+      "mf": 160
+     },
+     "noNewStreets": true,
+     "staffRec": "Approval with condition (no office warehouse)",
+     "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at the model default $230k per apartment (GEPAR multi-family median, Nov 2026, only 8 sales)."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "agendaUrl": "https://elpasotexas.legistar.com/View.ashx?M=A&ID=1460800&GUID=9D863532-D693-48AA-84F7-321B2AE7BD1A",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2670",
+     "type": "Minutes",
+     "title": "CPC minutes for October 22, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00058",
+     "type": "Major combination",
+     "title": "QM Mission Ridge Estates",
+     "location": "North of Pellicano Dr. and East of Sun Fire Blvd.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "source": "BC-2671",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "Property lies in the ETJ."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00059",
+     "type": "Major combination",
+     "title": "The Wilkie",
+     "location": "West of Paisano and North of Doniphan Dr.",
+     "district": "1",
+     "zoneFrom": "M-2",
+     "source": "BC-2672",
+     "acres": 7.75,
+     "notes": "One industrial lot on 7.75 ac. Staff report gives no building area, so industrial square footage is needed to score."
+    },
+    {
+     "item": "4",
+     "case": "SURW26-00012",
+     "type": "ROW dedication",
+     "title": "Loma Real Avenue",
+     "scorable": false,
+     "reason": "Right-of-way dedication, no development"
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00024",
+     "type": "Resubdivision combination",
+     "title": "A.M.D. Subdivision Replat A",
+     "location": "North of Montana Ave. and West of Global Reach Dr.",
+     "district": "3",
+     "zoneFrom": "M-1",
+     "source": "BC-2674",
+     "acres": 529.82,
+     "notes": "City-owned 529.82 ac replatted into 3 industrial lots. No building area given, and City-owned land pays no property tax until sold."
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00060",
+     "type": "Resubdivision combination",
+     "title": "Mountain View Acres Replat A",
+     "location": "North of Sunland Park Dr. and West of Doniphan Dr.",
+     "district": "1",
+     "zoneFrom": "R-2A",
+     "source": "BC-2675",
+     "acres": 2.0,
+     "program": {
+      "sfd": 2
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "Replat of Tracts 15 and 16 into 2 single-family lots on existing Emory Rd (right-of-way and sidewalk waived). Home value uses Upper West Side median; area match is an assumption."
+    },
+    {
+     "item": "7",
+     "case": "PZST26-00010",
+     "type": "Special permit",
+     "title": "4565 Loma Linda Cir.",
+     "scorable": false,
+     "reason": "Setback reduction on an existing home, no new development"
+    },
+    {
+     "item": "8",
+     "case": "BC-2677",
+     "type": "Other business",
+     "title": "Envision El Paso plans and technical memos",
+     "scorable": false,
+     "reason": "Plan adoption, not a development"
+    }
+   ]
+  }
+ ]
+}

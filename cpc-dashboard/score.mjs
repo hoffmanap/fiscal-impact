@@ -1,0 +1,92 @@
+// Scores City Plan Commission agenda items with the fiscal evaluator's own engine.
+// Usage: node score.mjs agendas.json scored.json
+// The engine (compute, breakEven, defaultAssumptions) is read from the evaluator source so both tools stay in step.
+import fs from 'node:fs';
+import vm from 'node:vm';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const EVAL = path.join(here, '..', 'fiscal-evaluator', 'fiscal-evaluator.html');
+const [inFile = path.join(here, 'data/agendas.json'), outFile = path.join(here, 'data/scored.json')] = process.argv.slice(2);
+
+const html = fs.readFileSync(EVAL, 'utf8');
+const a = html.indexOf('// ---- Fiscal engine'), b = html.indexOf('const $=id=>');
+if (a < 0 || b < 0) throw new Error('Could not find the fiscal engine in the evaluator source');
+const ctx = {}; vm.createContext(ctx);
+vm.runInContext(html.slice(a, b) + '\n;globalThis.E={compute,breakEven,defaultAssumptions};', ctx);
+const { compute, breakEven, defaultAssumptions } = ctx.E;
+const A = defaultAssumptions();
+// Alternative views. Lifecycle: headline minus full street replacement, annualized (public network value $3.6B / 2,383 lane mi / 60 yr).
+// Stress: lifecycle, plus every department cost fully allocated (variability 100%), plus taxable value at 90% of price.
+const REPL_PER_LANE_MI = 3.6e9 / 2383, REPL_LIFE_YR = 60;
+function altNet(p, mode) {
+  const B = defaultAssumptions();
+  if (mode === 'stress') { B.depts.forEach(d => d.varb = 1); B.gfRate *= 0.9; }
+  const r = compute(p, B);
+  return { total: r.total - r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR, repl: r.laneMiles * REPL_PER_LANE_MI / REPL_LIFE_YR };
+}
+
+const RES = ['sfd', 'sfa', 'mf'], COM = ['retail', 'office', 'ind', 'lodging'];
+// Break-even average home value under an alternative view: scale residential values until the view's net is zero.
+function beView(p, mode) {
+  const eff = k => (p.unitVal && +p.unitVal[k] > 0) ? +p.unitVal[k] : A.lu[k].value;
+  const units = RES.reduce((s, k) => s + (+p[k] || 0), 0); if (!(units > 0)) return null;
+  const valRes = RES.reduce((s, k) => s + (+p[k] || 0) * eff(k), 0);
+  const at = m => { const q = Object.assign({}, p, { unitVal: {} }); RES.forEach(k => q.unitVal[k] = eff(k) * m); return altNet(q, mode).total; };
+  if (at(0.02) >= 0) return Math.round(0.02 * valRes / units);
+  if (at(8) < 0) return null;
+  let lo = 0.02, hi = 8; for (let i = 0; i < 50; i++) { const m = (lo + hi) / 2; if (at(m) >= 0) hi = m; else lo = m; }
+  return Math.round(hi * valRes / units);
+}
+const NON_DEV = /minutes|waiver|sidewalk|extension|appeal|amendment to the code|text amendment|election|briefing|discussion/i;
+const num = v => (v === '' || v == null || isNaN(+v)) ? null : +v;
+
+function score(it) {
+  const pr = it.program || {};
+  const units = RES.reduce((s, k) => s + (num(pr[k]) || 0), 0);
+  const sf = COM.reduce((s, k) => s + (num(pr[k]) || 0), 0);
+  const acres = num(it.acres);
+  const row = { units, nonres_sf: sf, net_annual: null, net_lifecycle: null, net_stress: null, be_lifecycle: null, be_stress: null, street_replacement: null, before_resurf: null, net_per_acre: null, breakeven_value: null, street_basis: '', missing: [] };
+  if (it.scorable === false || (!it.scorable && NON_DEV.test(it.type + ' ' + (it.title || '')))) { row.status = it.statusLabel || 'Not scored'; row.missing = [it.reason || 'Not a development proposal']; return row; }
+  if (!(acres > 0)) row.missing.push('site acreage');
+  if (!(units > 0 || sf > 0)) row.missing.push('units or floor area');
+  if (row.missing.length) { row.status = 'Needs input'; return row; }
+
+  const segs = Array.isArray(it.segs) ? it.segs : null;
+  let streetMode = 'uniform', basis = 'Assumed: 1.54 lane mi/acre (model average)';
+  if (it.privateStreets || it.noNewStreets) { streetMode = 'actual'; basis = it.privateStreets ? 'Private streets: no City cost' : 'No new public streets'; }
+  else if (segs && segs.length) { streetMode = 'actual'; basis = 'From plat: ' + segs.map(s => `${s.len} ft ${s.type}`).join(', '); }
+  else if (!/subdivision|plat/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }
+  const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: it.unitVal || {} };
+  RES.concat(COM).forEach(k => p[k] = num(pr[k]) || 0);
+  const r = compute(p, A);
+  const be = units > 0 ? breakEven(p, A) : null;
+  const lc = altNet(p, 'lifecycle'), st = altNet(p, 'stress');
+  Object.assign(row, {
+    status: r.total >= 0 ? 'Net positive' : 'Net negative',
+    net_annual: Math.round(r.total), net_lifecycle: Math.round(lc.total), net_stress: Math.round(st.total), be_lifecycle: beView(p, 'lifecycle'), be_stress: beView(p, 'stress'), street_replacement: Math.round(lc.repl), before_resurf: Math.round(r.totalOp), net_per_acre: Math.round(r.perAcreNet),
+    gf_net: Math.round(r.gf.net), sm_net: Math.round(r.sm.net), resurfacing: Math.round(r.life),
+    lane_miles: +r.laneMiles.toFixed(3), breakeven_value: be && be.avg ? Math.round(be.avg) : null, street_basis: basis
+  });
+  if (/^Assumed/.test(basis)) row.missing.push('street lengths (assumed)');
+  return row;
+}
+
+const src = JSON.parse(fs.readFileSync(inFile, 'utf8'));
+const rows = [];
+for (const m of src.meetings) for (const it of m.items) {
+  const s = score(it);
+  rows.push({
+    meeting: m.date, item: it.item ?? '', case_no: it.case ?? '', type: it.type ?? '', title: it.title ?? '', location: it.location ?? '',
+    district: it.district ?? '', acres: num(it.acres), zone_from: it.zoneFrom ?? '', zone_to: it.zoneTo ?? '', staff_rec: it.staffRec ?? '',
+    outcome: it.outcome ?? '', notes: it.notes ?? '', source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')
+  });
+}
+const code = fs.readFileSync(fileURLToPath(import.meta.url), 'utf8');
+fs.writeFileSync(outFile, JSON.stringify({ rows, meta: [
+  { label: 'score.mjs', value: code, type: 'code', lang: 'javascript' },
+  { label: 'Engine', value: 'compute() and breakEven() from the El Paso Development Fiscal Evaluator (EPS Envision El Paso model, FY2025), network resurfacing basis $75M / 2,383 centerline mi' },
+  { label: 'Input', value: path.basename(inFile) }
+] }, null, 1));
+console.log(`Scored ${rows.length} items -> ${outFile}`);
