@@ -299,7 +299,7 @@ function defaultAssumptions(){
   lu:{
    sfd:{value:274951,pphh:2,unitSF:2000},
    sfa:{value:270000,pphh:2,unitSF:1500},
-   mf:{value:230000,pphh:2,unitSF:950},
+   mf:{value:82000,pphh:2,unitSF:950},
    retail:{value:200,pp:0.15,sales:300,taxable:0.85,sfEmp:500},
    office:{value:240,pp:0.15,sales:0,taxable:0,sfEmp:300},
    ind:{value:175,pp:0.15,sales:0,taxable:0,sfEmp:1500},
@@ -408,7 +408,7 @@ const SAMPLE={name:'Sample: corridor mixed-use (example data)',zone:'C-4',row:'W
  streetMode:'uniform',laneMiles:0,includeDS:false,lifecycle:true};
 const PK_DEFAULT={sfd:'13.31',sfa:'13.30',mf:'13.02',retail:'14.26',office:'4.09',ind:'2.13',lodging:'13.15'};
 const PROTO=[[18,9,0,0,0,0,0],[12,16,14,2050,0,0,0],[8,15,20,8150,0,0,0],[0,11,77,6000,1950,0,1250],[0,8,127,6850,4900,0,1650],[0,8,120,8150,18400,0,12250],[0,3,135,19600,44100,0,29400],[0,0,0,0,5550,41650,0],[0,0,0,0,2800,26400,0],[15,0,0,0,0,0,0]];
-const PRESETS=[{label:'Sample application: corridor mixed-use, C-4',p:SAMPLE}].concat(PLACE_TYPES.map((pt,i)=>{const s=PROTO[i];return {label:'Model prototype: '+pt.name+' (5 ac., uses place type street rate)',p:{name:'Prototype: '+pt.name,placeType:pt.id,acres:5,sfd:s[0],sfa:s[1],mf:s[2],retail:s[3],office:s[4],ind:s[5],lodging:s[6],streetMode:'placetype',includeDS:true,lifecycle:false,stories:'',coverage:'',height:'',footprint:'',openSpace:'',front:'',rear:'',side:'',sideSt:'',parking:'',width:'',depth:'',unitSF:{sfd:'',sfa:'',mf:''}}}}));
+const PRESETS=[{label:'Sample application: corridor mixed-use, C-4',p:SAMPLE}].concat(PLACE_TYPES.map((pt,i)=>{const s=PROTO[i];return {label:'Model prototype: '+pt.name+' (5 ac., uses place type street rate)',p:{name:'Prototype: '+pt.name,placeType:pt.id,acres:5,sfd:s[0],sfa:s[1],mf:s[2],retail:s[3],office:s[4],ind:s[5],lodging:s[6],streetMode:'placetype',includeDS:true,lifecycle:false,stories:'',coverage:'',height:'',footprint:'',openSpace:'',front:'',rear:'',side:'',sideSt:'',parking:'',width:'',depth:'',unitSF:{sfd:'',sfa:'',mf:''},unitVal:{sfd:440000,sfa:270000,mf:230000}}}}));
 
 let A=Object.assign(defaultAssumptions(),store.get('fe-assume')||{});
 let P=Object.assign({},SAMPLE,store.get('fe-inputs')||{});
