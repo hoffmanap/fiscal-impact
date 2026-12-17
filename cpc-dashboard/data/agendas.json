@@ -37,7 +37,14 @@
      "unitVal": {
       "sfd": 239725
      },
-     "notes": "683 single-family lots on 136.59 ac, plus a 2.15 ac pond and two parks (9.62 ac). Street lengths not stated in the staff report, so streets use the model average (1.54 lane mi/acre). Home value uses the North East median (area match is an assumption)."
+     "notes": "683 single-family lots on 136.59 ac, plus a 2.15 ac pond and two parks (9.62 ac). Streets scaled from the preliminary plat (sheet 1 of 3) and lot density: about 28,000 ft of 32 ft local streets, a rough estimate (at 24,000 ft the lifecycle net is about -$159k a year, at 37,000 ft about -$462k). Home value uses the North East median (area match is an assumption).",
+     "segs": [
+      {
+       "type": "street",
+       "len": 28000,
+       "width": 32
+      }
+     ]
     },
     {
      "item": "4",
@@ -91,7 +98,14 @@
      "unitVal": {
       "sfd": 239725
      },
-     "notes": "115 residential lots (0.11 to 0.21 ac) on 21.65 ac, plus a 2.03 ac pond dedicated to the City. Street lengths not stated, so streets use the model average. Home value uses the North East median (area match is an assumption)."
+     "notes": "115 residential lots (0.11 to 0.21 ac) on 21.65 ac, plus a 2.03 ac pond dedicated to the City. Streets scaled from the preliminary plat: about 4,100 ft of 32 ft local streets (52 to 56 ft ROW), accurate to roughly 10%. Home value uses the North East median (area match is an assumption).",
+     "segs": [
+      {
+       "type": "street",
+       "len": 4100,
+       "width": 32
+      }
+     ]
     },
     {
      "item": "8",
@@ -451,6 +465,255 @@
      "title": "Envision El Paso plans and technical memos",
      "scorable": false,
      "reason": "Plan adoption, not a development"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2633",
+     "type": "Minutes",
+     "title": "CPC minutes for October 8, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00057",
+     "type": "Major combination",
+     "title": "Lomaland Park Subdivision",
+     "scorable": false,
+     "reason": "Public park lot, no taxable development",
+     "acres": 11.05
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00056",
+     "type": "Major combination",
+     "title": "Pebble Hills Regional Command Center",
+     "scorable": false,
+     "reason": "City police facility, one commercial lot, no taxable development",
+     "acres": 4.0
+    },
+    {
+     "item": "4",
+     "case": "SUNC26-00001",
+     "type": "Street name change",
+     "title": "Bob Mitchell Drive name change",
+     "scorable": false,
+     "reason": "Street name change"
+    },
+    {
+     "item": "5",
+     "case": "PLCP26-00003",
+     "type": "Plan amendment",
+     "title": "Artcraft and Westside land use amendment",
+     "scorable": false,
+     "reason": "Plan amendment; the rezoning is item 6"
+    },
+    {
+     "item": "6",
+     "case": "PZRZ26-00030",
+     "type": "Rezoning",
+     "title": "Artcraft and Westside rezoning (R-F and C-1 to C-3)",
+     "district": "1",
+     "zoneFrom": "R-F / C-1",
+     "source": "BC-2638",
+     "acres": 39.4,
+     "notes": "Proposed commercial development on 39.4 ac; the staff report gives no building area, so commercial square footage is needed to score."
+    },
+    {
+     "item": "7",
+     "case": "PZST25-00015",
+     "type": "Special permit",
+     "title": "2215, 2225 and 2227 Murchison",
+     "scorable": false,
+     "reason": "Governmental use in an existing building, no taxable development",
+     "acres": 1.52
+    },
+    {
+     "item": "8",
+     "case": "BC-2640",
+     "type": "Other business",
+     "title": "Density Bonus Program ordinance",
+     "scorable": false,
+     "reason": "Ordinance, not a development"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2582",
+     "type": "Minutes",
+     "title": "CPC minutes for September 24, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "PZRZ26-00010",
+     "type": "Rezoning",
+     "title": "4131 Thomason (R-4 to A-2)",
+     "scorable": false,
+     "reason": "Rezoning for an existing professional office, no new development; staff recommends denial",
+     "acres": 0.28
+    },
+    {
+     "item": "3",
+     "case": "PZST26-00007",
+     "type": "Special permit",
+     "title": "4131 Thomason (office, rear setback)",
+     "scorable": false,
+     "reason": "Existing professional office, no new development; staff recommends denial",
+     "acres": 0.28
+    }
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2554",
+     "type": "Minutes",
+     "title": "CPC minutes for September 10, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "PSEN26-00002",
+     "type": "Plat extension",
+     "title": "The Levee Subdivision (one-year extension)",
+     "scorable": false,
+     "reason": "Time extension on an approved plat, no new proposal",
+     "acres": 22.5
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00054",
+     "type": "Resubdivision combination",
+     "title": "Sunrise Acres No. 2 Replat G",
+     "location": "South of Hercules Ave. and West of Diana Dr.",
+     "district": "2",
+     "zoneFrom": "A-2",
+     "source": "BC-2556",
+     "acres": 0.35,
+     "program": {
+      "sfd": 2
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 0.35 ac of vacant land into 2 residential lots (6,700 to 8,547 sf); the staff report does not say whether they are houses or duplexes, so scored as 2 single-family homes. Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "4",
+     "case": "PZRZ26-00016",
+     "type": "Rezoning",
+     "title": "250 Lindbergh",
+     "scorable": false,
+     "reason": "Postponed from September 10; scored there",
+     "acres": 10.6
+    }
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2504",
+     "type": "Minutes",
+     "title": "CPC minutes for August 27, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00055",
+     "type": "Minor subdivision",
+     "title": "Strahan Subdivision",
+     "location": "South of Artcraft Rd. and East of Upper Valley Rd.",
+     "district": "1",
+     "source": "BC-2505",
+     "acres": 4.08,
+     "program": {
+      "sfd": 3
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "3 residential lots (1.18 to 4.08 ac) with access from Strahan Rd and a 10 ft right-of-way dedication, so no new public streets. Home value uses the Upper West Side median; large lots would likely sell for more (area and lot-size assumption). Existing homes are not stated."
+    },
+    {
+     "item": "3",
+     "case": "PZRZ26-00015",
+     "type": "Rezoning",
+     "title": "Turner and George (R-3 to A-O)",
+     "location": "11368 Turner Rd.",
+     "district": "6",
+     "zoneFrom": "R-3",
+     "source": "BC-2506",
+     "acres": 5.0,
+     "notes": "Proposed multifamily plus self-storage on 5 ac; the staff report gives no unit count or storage floor area (see the concept plan)."
+    },
+    {
+     "item": "4",
+     "case": "PZRZ26-00016",
+     "type": "Rezoning with subdivision concept plan",
+     "title": "250 Lindbergh (R-1 to R-2)",
+     "location": "250 Lindbergh St.",
+     "district": "1",
+     "zoneFrom": "R-1",
+     "source": "BC-2507",
+     "acres": 10.6,
+     "program": {
+      "sfd": 21
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "notes": "Concept plan shows 21 single-family lots on 10.6 ac; the concept plan's street layout is not in the staff report, so street lengths are needed. Home value uses the Upper West Side median (area match is an assumption)."
+    },
+    {
+     "item": "5",
+     "case": "PZST26-00004",
+     "type": "Special permit",
+     "title": "4531 Emory Rd. (3 infill lots)",
+     "location": "4531 Emory Rd.",
+     "district": "1",
+     "zoneFrom": "R-2A",
+     "source": "BC-2508",
+     "acres": 0.63,
+     "program": {
+      "sfd": 3
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "scorable": true,
+     "notes": "Special permit for a reduced average lot width on 3 single-family lots on 0.63 ac of an existing street. Home value uses the Upper West Side median (area match is an assumption). Existing homes are not stated."
+    },
+    {
+     "item": "6",
+     "case": "BC-2509",
+     "type": "Other business",
+     "title": "ETJ release process briefing",
+     "scorable": false,
+     "reason": "Presentation, not a development"
     }
    ]
   }
