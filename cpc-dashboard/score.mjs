@@ -90,9 +90,19 @@ function score(it) {
   let streetMode = 'uniform', basis = 'Assumed: 1.54 lane mi/acre (model average)';
   if (it.privateStreets || it.noNewStreets) { streetMode = 'actual'; basis = it.privateStreets ? 'Private streets: no City cost' : 'No new public streets'; }
   else if (segs && segs.length) { streetMode = 'actual'; basis = 'From plat: ' + segs.map(s => `${s.len} ft ${s.type}`).join(', '); }
-  else if (!/subdivision|plat/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }
+  else if (!/subdivision|plat|major|combination|preliminary/i.test(it.type || '')) { streetMode = 'actual'; basis = 'Assumed: no new public streets (rezoning or permit on an existing parcel)'; }
   const p = { acres, placeType: it.placeType || 2, streetMode, segs: segs || [], laneMiles: 0, includeDS: false, lifecycle: true, unitVal: Object.assign({}, it.existingBuildings ? { mf: 82426 } : {}, it.unitVal || {}) };
   RES.concat(COM).forEach(k => p[k] = num(pr[k]) || 0);
+  if (streetMode === 'uniform') {
+    // The model-average street rate is not credible for a specific plat (it implies far more pavement than the site), so hold the score until street lengths are read from the plat.
+    // Indicative only: Golden Valley's plat works out to about 0.087 new lane miles per acre.
+    const q = Object.assign({}, p, { streetMode: 'actual', laneMiles: 0.087 * acres });
+    const ind = altNet(q, 'lifecycle').total;
+    row.status = 'Needs input'; row.missing = ['street lengths from the plat'];
+    row.notes_extra = `Indicative only: at Golden Valley's street density (0.087 lane mi/acre) the lifecycle net would be about ${ind < 0 ? '-' : '+'}$${Math.abs(Math.round(ind)).toLocaleString('en-US')} a year.`;
+    row.indicative_lifecycle = Math.round(ind);
+    return row;
+  }
   const r = compute(p, A);
   const be = units > 0 ? breakEven(p, A) : null;
   const lc = altNet(p, 'lifecycle'), st = altNet(p, 'stress');
@@ -113,7 +123,7 @@ for (const m of src.meetings) for (const it of m.items) {
   rows.push({
     meeting: m.date, item: it.item ?? '', case_no: it.case ?? '', type: it.type ?? '', title: it.title ?? '', location: it.location ?? '',
     district: it.district ?? '', acres: num(it.acres), zone_from: it.zoneFrom ?? '', zone_to: it.zoneTo ?? '', staff_rec: it.staffRec ?? '',
-    outcome: it.outcome ?? '', notes: it.notes ?? '', source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')
+    outcome: it.outcome ?? '', notes: [it.notes, s.notes_extra].filter(Boolean).join(' '), source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')
   });
 }
 const code = fs.readFileSync(fileURLToPath(import.meta.url), 'utf8');

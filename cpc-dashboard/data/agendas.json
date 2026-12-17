@@ -1,6 +1,159 @@
 {
  "meetings": [
   {
+   "date": "2026-12-17",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2834",
+     "type": "Minutes",
+     "title": "CPC minutes for December 3, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00065",
+     "type": "Major combination",
+     "title": "Dyer Fuel Storage Facility & Lift Station",
+     "scorable": false,
+     "reason": "Utility lot (El Paso Water): one commercial lot, no taxable development",
+     "acres": 2.76
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00079",
+     "type": "Major preliminary",
+     "title": "Vista del Norte Estates Unit Six",
+     "location": "South of Stan Roberts Ave. and West of Dyer St.",
+     "district": "4",
+     "zoneFrom": "P-R I",
+     "source": "BC-2836",
+     "acres": 136.59,
+     "program": {
+      "sfd": 683
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "notes": "683 single-family lots on 136.59 ac, plus a 2.15 ac pond and two parks (9.62 ac). Street lengths not stated in the staff report, so streets use the model average (1.54 lane mi/acre). Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00071",
+     "type": "Major combination",
+     "title": "Iron Pointe Unit One",
+     "location": "North of Montana Ave. and East of Global Reach Dr.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed"
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00058",
+     "type": "Major combination",
+     "title": "QM Mission Ridge Estates",
+     "location": "North of Pellicano Dr. and East of Sun Fire Blvd.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed"
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00069",
+     "type": "Major combination",
+     "title": "Stable Road Subdivision",
+     "location": "North of Montana Ave. and East of Rich Beem Blvd.",
+     "district": "ETJ",
+     "zoneFrom": "ETJ",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed"
+    },
+    {
+     "item": "7",
+     "case": "SUSU26-00074",
+     "type": "Major combination",
+     "title": "Price Brothers Crossing Unit Two",
+     "location": "East of Patriot Blvd. and South of Texas/New Mexico State Line",
+     "district": "4",
+     "zoneFrom": "R-5/c",
+     "source": "BC-2841",
+     "acres": 21.65,
+     "program": {
+      "sfd": 115
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "notes": "115 residential lots (0.11 to 0.21 ac) on 21.65 ac, plus a 2.03 ac pond dedicated to the City. Street lengths not stated, so streets use the model average. Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "8",
+     "case": "SUSU26-00078",
+     "type": "Resubdivision combination",
+     "title": "Nagual Trailhead",
+     "scorable": false,
+     "reason": "One park lot, no taxable development",
+     "acres": 0.63
+    },
+    {
+     "item": "9",
+     "case": "SUSU26-00077",
+     "type": "Resubdivision combination",
+     "title": "High Plains View Trailhead",
+     "scorable": false,
+     "reason": "Replat to dedicate land for public use, no taxable development",
+     "acres": 0.23
+    },
+    {
+     "item": "10",
+     "case": "SUSU26-00076",
+     "type": "Resubdivision combination",
+     "title": "Lanoria Point Trailhead",
+     "scorable": false,
+     "reason": "Two public-use lots, no taxable development",
+     "acres": 0.384
+    },
+    {
+     "item": "11",
+     "case": "SUSU26-00072",
+     "type": "Resubdivision combination",
+     "title": "Maximo Estates",
+     "location": "Spanish Courts / Maximo Dr.",
+     "district": "1",
+     "source": "BC-2848",
+     "acres": 3.05,
+     "program": {
+      "sfd": 3
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "Replat into 3 single-family lots (0.44 to 2.16 ac); access from Maximo Dr. and a 24 ft access easement, so no new public streets. Home value uses the Upper West Side median (area match is an assumption). Existing homes on the lots are not stated."
+    },
+    {
+     "item": "12",
+     "case": "PZST26-00017",
+     "type": "Special permit",
+     "title": "820 Park St. (infill apartments)",
+     "location": "820 Park St.",
+     "district": "8",
+     "zoneFrom": "A-3",
+     "source": "BC-2849",
+     "acres": 0.08,
+     "scorable": true,
+     "notes": "Infill multifamily with a 100% parking reduction on 0.08 ac; the staff report does not state the unit count (see the site plan)."
+    }
+   ]
+  },
+  {
    "date": "2026-12-03",
    "agendaUrl": "https://elpasotexas.legistar.com/View.ashx?M=A&ID=1468197&GUID=D25AA9B5-FC55-4DF5-B761-F708B70000E9",
    "items": [
@@ -139,6 +292,64 @@
      "noNewStreets": true,
      "staffRec": "Approval with condition (no office warehouse)",
      "notes": "Conceptual plan: five 3-story buildings, 38+38+33+33+18 = 160 apartments on 3.6 ac (44 units/ac), plus a leasing office. Fronts four existing streets; no new public streets. Plan is non-binding. 160 is also the staff traffic-study threshold. Scored at $134,350 per new apartment (median per unit, MLS multifamily buildings built 2010 or later, 95 sales)."
+    }
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-2745",
+     "type": "Minutes",
+     "title": "CPC minutes for November 5, 2026",
+     "scorable": false,
+     "reason": "Minutes"
+    },
+    {
+     "item": "2",
+     "case": "SUSU26-00066",
+     "type": "Major preliminary",
+     "title": "Desert Pass Subdivision Unit 7",
+     "scorable": false,
+     "reason": "Street right-of-way dedication, no taxable development",
+     "acres": 0.8
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00064",
+     "type": "Major combination",
+     "title": "Golden Valley Estates",
+     "scorable": false,
+     "reason": "Postponed to December 3 and scored there"
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00068",
+     "type": "Resubdivision combination",
+     "title": "Country Club Place Southside Replat D",
+     "location": "West of Doniphan Dr. and South of Mesa St.",
+     "district": "1",
+     "zoneFrom": "R-1",
+     "source": "BC-2748",
+     "acres": 1.0,
+     "program": {
+      "sfd": 2
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 1 ac into 2 single-family lots (0.45 and 0.54 ac) on Sunset Rd, so no new public streets. Home value uses the Upper West Side median (same area as Avila Barrio; assumption). Existing homes are not stated."
+    },
+    {
+     "item": "5",
+     "case": "BC-2749",
+     "type": "Other business",
+     "title": "2027 CPC meeting schedule",
+     "scorable": false,
+     "reason": "Not a development"
     }
    ]
   },
