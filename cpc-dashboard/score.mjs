@@ -117,13 +117,15 @@ function score(it) {
 }
 
 const src = JSON.parse(fs.readFileSync(inFile, 'utf8'));
+const GEO_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'data', 'geocode.json');
+const GEO = fs.existsSync(GEO_FILE) ? JSON.parse(fs.readFileSync(GEO_FILE, 'utf8')) : {};
 const rows = [];
 for (const m of src.meetings) for (const it of m.items) {
   const s = score(it);
   rows.push({
     meeting: m.date, item: it.item ?? '', case_no: it.case ?? '', type: it.type ?? '', title: it.title ?? '', location: it.location ?? '',
     district: it.district ?? '', acres: num(it.acres), zone_from: it.zoneFrom ?? '', zone_to: it.zoneTo ?? '', staff_rec: it.staffRec ?? '',
-    outcome: it.outcome ?? '', notes: [it.notes, s.notes_extra].filter(Boolean).join(' '), source: it.source ?? m.agendaUrl ?? '', ...s, missing: s.missing.join('; ')
+    outcome: it.outcome ?? '', notes: [it.notes, s.notes_extra].filter(Boolean).join(' '), source: it.source ?? m.agendaUrl ?? '', lat: GEO[(it.location ?? '').trim()]?.[0] ?? null, lng: GEO[(it.location ?? '').trim()]?.[1] ?? null, geo_basis: GEO[(it.location ?? '').trim()]?.[2] ?? '', ...s, missing: s.missing.join('; ')
   });
 }
 const code = fs.readFileSync(fileURLToPath(import.meta.url), 'utf8');

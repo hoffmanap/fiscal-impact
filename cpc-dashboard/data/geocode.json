@@ -1,0 +1,332 @@
+{
+"11368 Turner Rd.": [
+31.798,
+-106.3015,
+"address",
+0
+],
+"1401 N. Mesa St.": [
+31.7676,
+-106.495,
+"address",
+0
+],
+"210 N. Lee St.": [
+31.7659,
+-106.4713,
+"address",
+0
+],
+"2611 John Hayes St.": [
+31.7945,
+-106.217,
+"address",
+0
+],
+"4021 Hercules Ave. and 8327 Mercury St.": [
+31.8551,
+-106.4451,
+"address",
+0
+],
+"4531 Emory Rd.": [
+31.828,
+-106.5733,
+"address",
+0
+],
+"529 Schwabe St.": [
+31.7163,
+-106.3628,
+"address",
+0
+],
+"6375 Montana Ave.": [
+31.7899,
+-106.4048,
+"address",
+0
+],
+"7321 North Loop Dr.": [
+31.7513,
+-106.375,
+"address",
+0
+],
+"7345 Dewberry Dr.": [
+31.9133,
+-106.5653,
+"address",
+0
+],
+"7912 North Loop Dr.": [
+31.7311,
+-106.3525,
+"address",
+0
+],
+"820 Park St.": [
+31.7543,
+-106.4746,
+"address",
+0
+],
+"8612, 8614, 8616 and 8618 Neptune St.": [
+31.8593,
+-106.4428,
+"address",
+0
+],
+"East of Redd Rd. and South of Transmountain Rd.": [
+31.8917,
+-106.5421,
+"approximate",
+3616
+],
+"East of Resler Dr. and North of Transmountain Rd.": [
+31.9075,
+-106.5667,
+"intersection",
+127
+],
+"East of Yarbrough Dr. and North of North Loop Dr.": [
+31.7228,
+-106.361,
+"approximate",
+2472
+],
+"Generally East of North Desert Blvd. and North of Transmountain Rd.": [
+31.9051,
+-106.5819,
+"intersection",
+720
+],
+"Generally North of Vista del Sol Dr. and West of Joe Battle Blvd.": [
+31.7456,
+-106.264,
+"intersection",
+1144
+],
+"Generally Southeast of Americas Ave. and Northeast of N. Loop Dr.": [
+31.6868,
+-106.2938,
+"intersection",
+1059
+],
+"North of Borderland Rd. and East of Strahan Rd.": [
+31.8831,
+-106.604,
+"intersection",
+844
+],
+"North of Borderland Rd. and West of Westside Dr.": [
+31.8876,
+-106.6139,
+"approximate",
+2240
+],
+"North of Edgar Park Ave. and west of Gateway South Blvd": [
+31.8551,
+-106.4397,
+"intersection",
+387
+],
+"North of Gomez Rd. and West of Westside Dr.": [
+31.8642,
+-106.6275,
+"intersection",
+309
+],
+"North of Montana Ave. and East of Global Reach Dr.": [
+31.7988,
+-106.3306,
+"intersection",
+388
+],
+"North of Montana Ave. and East of Rich Beem Blvd.": [
+31.8059,
+-106.2519,
+"intersection",
+998
+],
+"North of Montana Ave. and West of Airway Blvd.": [
+31.7928,
+-106.3949,
+"intersection",
+663
+],
+"North of Montana Ave. and West of Global Reach Dr.": [
+31.7988,
+-106.3306,
+"intersection",
+388
+],
+"North of Montoya Ln. and West of South Desert Blvd.": [
+31.8757,
+-106.5809,
+"intersection",
+169
+],
+"North of Pebble Hills Blvd. and West of John Hayes St.": [
+31.7883,
+-106.2239,
+"approximate",
+1904
+],
+"North of Pellicano Dr. and East of Joe Battle Blvd.": [
+31.7235,
+-106.2657,
+"intersection",
+786
+],
+"North of Pellicano Dr. and East of Sun Fire Blvd.": [
+31.7298,
+-106.2589,
+"intersection",
+981
+],
+"North of Redd Rd. and West of Resler Dr.": [
+31.8756,
+-106.5546,
+"intersection",
+1208
+],
+"North of Rojas Dr. and West of Eastlake Blvd.": [
+31.6871,
+-106.2596,
+"intersection",
+1403
+],
+"North of Sunland Park Dr. and West of Doniphan Dr.": [
+31.8105,
+-106.5492,
+"intersection",
+536
+],
+"North of Westside Dr. and West of Upper Valley Rd.": [
+31.8639,
+-106.6195,
+"intersection",
+1217
+],
+"North of Zaragoza Rd. and West of North Loop Dr.": [
+31.7105,
+-106.3175,
+"intersection",
+974
+],
+"South of Artcraft Rd. and East of Upper Valley Rd.": [
+31.8799,
+-106.6143,
+"intersection",
+666
+],
+"South of Artcraft Rd. and West of Desert Blvd.": [
+31.885,
+-106.5834,
+"intersection",
+594
+],
+"South of Canutillo La Union Ave. and West of Strahan Rd.": [
+31.9079,
+-106.6087,
+"approximate",
+1713
+],
+"South of Dyer St. and West of Railroad Dr.": [
+31.8239,
+-106.4412,
+"intersection",
+694
+],
+"South of Eastlake Blvd. and East of Peyton Dr.": [
+31.6871,
+-106.2534,
+"approximate",
+2568
+],
+"South of Gomez Rd. and East of Westside Dr.": [
+31.8642,
+-106.6275,
+"intersection",
+309
+],
+"South of Hercules Ave. and West of Diana Dr.": [
+31.8589,
+-106.4284,
+"intersection",
+1339
+],
+"South of I-10 and East of Doniphan Dr.": [
+31.9478,
+-106.5929,
+"approximate",
+1920
+],
+"South of Pebble Hills Blvd. and West of Joe Battle Blvd.": [
+31.773,
+-106.2662,
+"intersection",
+814
+],
+"South of Pebble Hills Blvd. and West of N. Zaragoza Rd.": [
+31.7706,
+-106.2642,
+"intersection",
+1251
+],
+"South of Pebble Hills Dr. and West of Zaragoza Rd.": [
+31.7841,
+-106.245,
+"intersection",
+152
+],
+"South of Pellicano Dr. and West of Darrington Rd.": [
+31.7165,
+-106.2389,
+"approximate",
+4814
+],
+"South of Stan Roberts Ave. and West of Dyer St.": [
+31.9848,
+-106.3415,
+"intersection",
+1186
+],
+"South of Stan Roberts Sr Ave. and West of McCombs St.": [
+31.9764,
+-106.4002,
+"approximate",
+2791
+],
+"West of Doniphan Dr. and North of Artcraft Rd.": [
+31.8804,
+-106.5934,
+"intersection",
+301
+],
+"West of Doniphan Dr. and South of Mesa St": [
+31.8436,
+-106.5805,
+"intersection",
+566
+],
+"West of Doniphan Dr. and South of Mesa St.": [
+31.8436,
+-106.5805,
+"intersection",
+566
+],
+"West of Doniphan Dr. and South of Redd Rd.": [
+31.8696,
+-106.5683,
+"approximate",
+4056
+],
+"West of McCombs St. and North of Gateway South Blvd.": [
+31.9178,
+-106.4185,
+"approximate",
+3205
+]
+}

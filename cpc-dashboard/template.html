@@ -33,6 +33,9 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var
 .cp details{margin-top:24px;font-size:14px;color:var(--color-fg-muted)}
 .cp details p{max-width:75ch;margin:8px 0}
 .cp .foot{margin-top:20px;font-size:13px;color:var(--color-fg-muted)}
+.cp #mapwrap .mapbox{height:480px;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);overflow:hidden}
+.cp .leaflet-popup-content{font-size:13px;margin:10px 12px}
+.cp .mlink{background:none;border:0;padding:0;color:var(--color-ok);text-decoration:underline;cursor:pointer;font:inherit}
 @media(max-width:600px){.cp .brow{grid-template-columns:1fr 90px}.cp .brow .track{grid-column:1/-1;order:3}}
 @media print{body{background:#fff}.cp .view{display:none}}
 </style></head><body>
@@ -40,7 +43,9 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var
 <h1 id="title">City Plan Commission agenda: fiscal impact of each proposal</h1>
 <p class="lede"><span data-draw="lede">—</span></p>
 <div class="view"><label for="viewSel">View</label>
-<select class="dash-select" id="viewSel" aria-label="Fiscal view"><option value="lifecycle" selected>Lifecycle (default)</option><option value="operating">Operating only</option><option value="stress">Stress</option></select></div>
+<select class="dash-select" id="viewSel" aria-label="Fiscal view"><option value="lifecycle" selected>Lifecycle (default)</option><option value="operating">Operating only</option><option value="stress">Stress</option></select>
+<label for="showSel" style="margin-left:12px">Show</label>
+<select class="dash-select" id="showSel" aria-label="Which items to show"><option value="scored" selected>Scored items</option><option value="needs">Needs more input</option><option value="etj">Outside city limits (ETJ)</option><option value="all">All development items</option></select></div>
 <p class="sub" id="v-lifecycle" style="max-width:80ch;margin:0 0 12px"><b>Lifecycle:</b> the fiscal model's operating revenue minus service cost, minus street resurfacing, minus the full replacement of any new public streets over their life.</p>
 <p class="sub" id="v-operating" style="max-width:80ch;margin:0 0 12px" hidden><b>Operating only:</b> the fiscal model as published. It resurfaces new streets but never pays to rebuild them, so it is the optimistic end of the range.</p>
 <p class="sub" id="v-stress" style="max-width:80ch;margin:0 0 12px" hidden><b>Stress:</b> the lifecycle view with two harsher assumptions: every General Fund department's cost grows fully with population (the model treats only Police, Fire, Public Health and Library that way, and about a quarter of the rest), and property tax is taken at 90% of market value (to allow for caps and exemptions).</p>
@@ -53,6 +58,10 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font:16px/1.5 var
 
 <h2 id="bars-h">Net annual impact to the City</h2>
 <div class="bars" data-draw="bars" role="img" aria-label="Bar chart of annual net fiscal impact for each scored agenda item">—</div>
+
+<h2 id="map-h">Map</h2>
+<p class="sub" style="max-width:80ch;margin:0 0 8px">Each dot is a proposal, placed at the intersection or address named in the agenda, so it is approximate. Green is net positive and red net negative in the selected view; gray is waiting on input or outside the city. Follows the View and Show choices above. Click a dot for its summary.</p>
+<div data-draw="map" id="mapwrap">—</div>
 
 <h2 id="items-h">Every agenda item</h2>
 <div class="scroll">
@@ -108,6 +117,8 @@ const F={lifecycle:'net_lifecycle',operating:'net_annual',stress:'net_stress'};
 const BE={lifecycle:'be_lifecycle',operating:'breakeven_value',stress:'be_stress'};
 const TF={lifecycle:'net_lifecycle',operating:'net_operating',stress:'net_stress'};
 const has=(r,k)=>r[k]!==''&&r[k]!=null;
+let SHOW='scored';
+const showRow=r=>SHOW==='scored'?has(r,F[VIEW]):SHOW==='needs'?r.status==='Needs input':SHOW==='etj'?/ETJ|Outside/i.test(r.status||''):r.status!=='Not scored';
 dash.calc('totals',{title:'Agenda totals',inputs:['scored'],
  fn:(scored0)=>{const scored=scored0.filter(r=>r.status!=='Not scored');const sum=k=>scored.reduce((s,r)=>s+(r[k]!==''&&r[k]!=null?+r[k]:0),0);
   return [{items:scored.length,
@@ -143,7 +154,7 @@ dash.draw('head',(th)=>{
 dash.draw('rows',(tb)=>{const d=dash.data('scored');
  if(d.status!=='ok'){tb.replaceChildren();return}
  // Only items with a fiscal result are listed; not-scored, ETJ and needs-input items stay in agendas.json and in the counts above.
- tb.replaceChildren(...d.data.filter(r=>has(r,F[VIEW])).map(r=>{const tr=document.createElement('tr');tr.dataset.case=r.case_no;tr.style.cursor='pointer';
+ tb.replaceChildren(...d.data.filter(showRow).map(r=>{const tr=document.createElement('tr');tr.dataset.case=r.case_no;tr.style.cursor='pointer';
   const c=(t,cls)=>{const td=document.createElement('td');if(cls)td.className=cls;td.textContent=t;return td};
   const prop=document.createElement('td');
   const b=document.createElement('div');b.textContent=r.title||r.type;
@@ -186,12 +197,44 @@ dash.draw('detail',(el)=>{const d=dash.data('scored');if(d.status!=='ok'){el.tex
  const why=document.createElement('p');why.className='sub';why.style.maxWidth='80ch';
  why.textContent=diffs.length?`Stress minus operating is ${money(D.stress.total-D.operating.total)}. Largest changes: ${diffs.slice(0,3).map(o=>o.l+' '+money(o.x)).join('; ')}.`:'Stress and operating give the same result for this proposal.';wrap.append(why);
  el.replaceChildren(wrap)});
+
+let LMAP=null,LLAYER=null,LFAIL=false,LLOAD=false;
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const mcolor=r=>{if(has(r,F[VIEW]))return +r[F[VIEW]]>=0?(css('--color-ok')||'#2e7d32'):(css('--color-bad')||'#c62828');return '#8a8a8a'};
+const popupFor=r=>{const d=document.createElement('div');const b=document.createElement('b');b.textContent=r.title||r.type;d.append(b);
+ const l=document.createElement('div');l.className='sub';l.textContent=[r.case_no,r.meeting,r.location].filter(Boolean).join(' · ');d.append(l);
+ const v=document.createElement('div');v.textContent=has(r,F[VIEW])?usd(+r[F[VIEW]])+' a year':r.status;d.append(v);
+ if(r.detail){const a=document.createElement('button');a.className='mlink';a.textContent='See breakdown';a.addEventListener('click',()=>{SEL=r.case_no;dash.draw('detail');const h=document.getElementById('detail-h');if(h)h.scrollIntoView({behavior:'smooth'})});d.append(a)}return d};
+const mapRows=()=>{const d=dash.data('scored');const seen={};return (d.status==='ok'?d.data:[]).filter(r=>r.lat!=null&&showRow(r)).map(r=>{const k=r.lat+','+r.lng;const n=seen[k]=(seen[k]||0)+1;
+ return {r,lat:r.lat+(n>1?0.0015*Math.sin(n*2.4):0),lng:r.lng+(n>1?0.0015*Math.cos(n*2.4):0)}})};
+function svgMap(box,pts,msg){const W=900,H=480,pad=30;const la=pts.map(p=>p.lat),lo=pts.map(p=>p.lng);
+ const a0=Math.min(...la),a1=Math.max(...la),o0=Math.min(...lo),o1=Math.max(...lo);
+ const kx=Math.cos((a0+a1)/2*Math.PI/180);const sx=(W-2*pad)/Math.max((o1-o0)*kx,1e-6),sy=(H-2*pad)/Math.max(a1-a0,1e-6),s=Math.min(sx,sy);
+ const ns='http://www.w3.org/2000/svg';const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 '+W+' '+H);svg.setAttribute('role','img');svg.setAttribute('aria-label','Scatter map of proposals');svg.style.width='100%';svg.style.background='var(--color-panel)';
+ pts.forEach(p=>{const c=document.createElementNS(ns,'circle');c.setAttribute('cx',pad+(p.lng-o0)*kx*s);c.setAttribute('cy',H-pad-(p.lat-a0)*s);c.setAttribute('r',7);c.setAttribute('fill',mcolor(p.r));c.setAttribute('fill-opacity','.8');c.setAttribute('stroke','#fff');
+  const t=document.createElementNS(ns,'title');t.textContent=(p.r.title||p.r.type)+' — '+(has(p.r,F[VIEW])?usd(+p.r[F[VIEW]]):p.r.status);c.append(t);c.style.cursor='pointer';c.addEventListener('click',()=>{if(p.r.detail){SEL=p.r.case_no;dash.draw('detail');document.getElementById('detail-h').scrollIntoView({behavior:'smooth'})}});svg.append(c)});
+ const n=document.createElement('p');n.className='sub';n.textContent=msg;return [svg,n]}
+dash.draw('map',(el)=>{const pts=mapRows();
+ if(!pts.length){el.textContent='No located items for this selection.';return}
+ if(LFAIL||(!window.L&&!LLOAD&&false)){el.replaceChildren(...svgMap(el,pts,'Street map tiles could not load, so positions are shown without a base map (north is up).'));return}
+ if(!window.L){if(!LLOAD){LLOAD=true;const k=document.createElement('link');k.rel='stylesheet';k.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.append(k);
+  const s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=()=>dash.draw('map');s.onerror=()=>{LFAIL=true;dash.draw('map')};document.head.append(s);setTimeout(()=>{if(!window.L){LFAIL=true;dash.draw('map')}},8000)}
+  el.textContent='Loading map…';return}
+ if(!LMAP||!el.contains(LMAP.getContainer())){const box=document.createElement('div');box.className='mapbox';el.replaceChildren(box);
+  LMAP=L.map(box,{scrollWheelZoom:false}).setView([31.85,-106.45],11);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; OpenStreetMap contributors'}).addTo(LMAP);LLAYER=L.layerGroup().addTo(LMAP)}
+ LLAYER.clearLayers();
+ pts.forEach(p=>L.circleMarker([p.lat,p.lng],{radius:8,color:'#fff',weight:1.5,fillColor:mcolor(p.r),fillOpacity:.85}).bindPopup(()=>popupFor(p.r)).addTo(LLAYER));
+ LMAP.fitBounds(L.latLngBounds(pts.map(p=>[p.lat,p.lng])).pad(0.1),{maxZoom:13});
+ setTimeout(()=>LMAP.invalidateSize(),50)});
 const itemsTbl=document.getElementById('items');
 if(itemsTbl)itemsTbl.addEventListener('click',e=>{const tr=e.target.closest('tr[data-case]');if(!tr)return;SEL=tr.dataset.case;dash.draw('detail');const h=document.getElementById('detail-h');if(h)h.scrollIntoView({behavior:'smooth'})});
 const sel=document.getElementById('viewSel');
 sel.addEventListener('change',()=>{VIEW=sel.value;
  ['lifecycle','operating','stress'].forEach(k=>{const p=document.getElementById('v-'+k);if(p)p.hidden=(k!==VIEW)});
- ['k_net','lede','bars','head','rows','detail'].forEach(n=>dash.draw(n))});
+ ['k_net','lede','bars','head','rows','detail','map'].forEach(n=>dash.draw(n))});
+const showSel=document.getElementById('showSel');
+showSel.addEventListener('change',()=>{SHOW=showSel.value;['rows','map'].forEach(n=>dash.draw(n))});
 __runDraws();
 }
 </script>
