@@ -163,7 +163,14 @@
      "source": "BC-2849",
      "acres": 0.08,
      "scorable": true,
-     "notes": "Infill multifamily with a 100% parking reduction on 0.08 ac; the staff report does not state the unit count (see the site plan)."
+     "notes": "Special permit and site plan for a 12-unit, 3-story apartment building on 0.08 ac (3,600 sf lot, per the site plan) in the downtown area, with a 100% parking reduction. Priced at the new-apartment value.",
+     "program": {
+      "mf": 12
+     },
+     "noNewStreets": true,
+     "unitVal": {
+      "mf": 134350
+     }
     }
    ]
   },
@@ -714,6 +721,1106 @@
      "title": "ETJ release process briefing",
      "scorable": false,
      "reason": "Presentation, not a development"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-27",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00046",
+     "type": "Major combination",
+     "title": "Las Casitas de Montoya",
+     "location": "South of Artcraft Rd. and West of Desert Blvd.",
+     "district": "1",
+     "acres": 9.62,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 77
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 2800,
+       "width": 32
+      }
+     ],
+     "notes": "77 single-family lots, 5 open-area lots, a pond and a commercial lot on 9.62 ac. Streets are an estimate of about 2,800 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots."
+    },
+    {
+     "item": "3",
+     "case": "PZDS26-00024",
+     "type": "Detailed site plan",
+     "title": "424 Redd",
+     "location": "424 Redd Road",
+     "district": "8",
+     "acres": 0.39,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Commercial site plan, no building area stated"
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00047",
+     "type": "Major combination",
+     "title": "Desert Bloom Casitas Subdivision",
+     "location": "South of Dyer St. and West of Railroad Dr.",
+     "district": "4",
+     "acres": 8.23,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 65
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 2340,
+       "width": 32
+      }
+     ],
+     "notes": "65 single-family lots (3,500 to 5,316 sf) on 8.23 ac. Streets are an estimate of about 2,340 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots."
+    },
+    {
+     "item": "5",
+     "case": "PZDS26-00023",
+     "type": "Detailed site plan",
+     "title": "Montoya and Desert (small-lot site plan)",
+     "location": "North of Montoya Ln. and West of South Desert Blvd.",
+     "district": "1",
+     "acres": 8.425,
+     "source": "Legistar staff report",
+     "notes": "Single-family small-lot development on 8.4 ac; no lot count in the report text."
+    },
+    {
+     "item": "6",
+     "case": "PZST26-00012",
+     "type": "Special permit",
+     "title": "617 Meadowlark",
+     "location": "617 Meadowlark Dr.",
+     "district": "1",
+     "acres": 0.69,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Side setback reduction for a single home"
+    }
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00048",
+     "type": "Subdivision",
+     "title": "Skyview Estates Unit Six",
+     "location": "Extraterritorial Jurisdiction",
+     "district": "ETJ",
+     "acres": 49.75,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "186 single-family lots."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00043",
+     "type": "Subdivision",
+     "title": "Mission Ridge Subdivision Unit One",
+     "location": "North of Rojas Dr. and West of Eastlake Blvd.",
+     "district": "ETJ",
+     "acres": 15.06,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "Three non-residential lots."
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00045",
+     "type": "Subdivision",
+     "title": "Billy Rogers Arroyo Park",
+     "location": "East of Stanton St. and North of Schuster Ave.",
+     "district": "8",
+     "acres": 84.57,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Public park dedication"
+    },
+    {
+     "item": "5",
+     "case": "PZST25-00014",
+     "type": "Special permit",
+     "title": "2810 Sacramento",
+     "location": "2810 Sacramento Ave.",
+     "district": "2",
+     "acres": 0.12,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Single infill lot"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00041",
+     "type": "Resubdivision",
+     "title": "Mulberry Estates",
+     "location": "West of Doniphan Dr. and South of Redd Rd.",
+     "district": "1",
+     "acres": 1.99,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 6
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 1.99 ac into 6 single-family lots (0.25 to 0.43 ac), scored with no new public streets. Home value uses the Upper West Side median (assumption)."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00044",
+     "type": "Resubdivision",
+     "title": "Mijares Subdivision",
+     "location": "North of Cesar Chavez Memorial Highway and West of Alameda",
+     "district": "7",
+     "acres": 0.97,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 4
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 0.97 ac into 4 residential lots with a right-of-way dedication, scored with no new public streets. Home value uses the model default."
+    },
+    {
+     "item": "4",
+     "case": "PZDS26-00021",
+     "type": "Detailed site plan",
+     "title": "710 N Americas",
+     "location": "710 N. Americas Ave.",
+     "district": "6",
+     "acres": 7.58,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Commercial site plan, no building area stated"
+    }
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00025",
+     "type": "Subdivision",
+     "title": "Cantera Commercial Center 1",
+     "location": "South of Pebble Hills Blvd. and West of Joe Battle Blvd.",
+     "district": "6",
+     "acres": 63.38,
+     "source": "Legistar staff report",
+     "notes": "Two commercial lots on 63.4 ac; no building area."
+    }
+   ]
+  },
+  {
+   "date": "2026-07-02",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00035",
+     "type": "Major combination",
+     "title": "Campo del Sol Phase 3",
+     "location": "West of McCombs St. and North of Gateway South Blvd.",
+     "district": "4",
+     "acres": 90.176,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 454
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 18200,
+       "width": 32
+      }
+     ],
+     "notes": "454 single-family lots on 90.18 ac. Streets are an estimate: about 40 ft of street per lot, so about 18,200 ft of 32 ft street (not measured from the plat). Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00037",
+     "type": "Resubdivision",
+     "title": "Vista del Sol Unit 107 replat",
+     "location": "South of Vista Del Sol Dr. and West of Joe Battle Blvd.",
+     "district": "6",
+     "acres": 21.065,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Easement updates on existing lots"
+    },
+    {
+     "item": "4",
+     "case": "PZDS26-00014",
+     "type": "Detailed site plan",
+     "title": "7345 Dewberry (townhomes)",
+     "location": "7345 Dewberry Dr.",
+     "district": "1",
+     "acres": 6.85,
+     "source": "Legistar staff report",
+     "notes": "Single-family attached homes on 6.85 ac; the staff report gives no unit count."
+    },
+    {
+     "item": "5",
+     "case": "PZDS25-00029",
+     "type": "Detailed site plan",
+     "title": "11412 Montana",
+     "location": "11412 Montana Ave.",
+     "district": "6",
+     "acres": 6.0,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Commercial site plan, no building area stated"
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00036",
+     "type": "Subdivision",
+     "title": "Montana Market",
+     "location": "North of Montana Ave. and West of Airway Blvd.",
+     "district": "3",
+     "acres": 11.6,
+     "source": "Legistar staff report",
+     "notes": "Four commercial lots on 11.6 ac; no building area."
+    },
+    {
+     "item": "7",
+     "case": "PZST25-00021",
+     "type": "Special permit",
+     "title": "12230 Pine Springs",
+     "location": "12230 Pine Springs Dr.",
+     "district": "6",
+     "acres": 2.87,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Helistop at an existing fire station"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00032",
+     "type": "Major combination",
+     "title": "Sun Ridge Unit Sixteen",
+     "location": "South of Montwood Blvd. and East of Sun Fire Blvd.",
+     "district": "5",
+     "acres": 2.56,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 12
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 480,
+       "width": 32
+      }
+     ],
+     "notes": "12 residential lots (6,343 to 8,932 sf) on 2.56 ac. Streets are an estimate of about 480 ft of 32 ft street (40 ft per lot). Home value uses the model default."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00034",
+     "type": "Major combination",
+     "title": "Dewberry Springs Subdivision",
+     "location": "East of Resler Dr. and North of Transmountain Rd.",
+     "district": "1",
+     "acres": 6.84,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 44
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 1600,
+       "width": 32
+      }
+     ],
+     "notes": "44 small lots (3,268 to 5,986 sf) on 6.84 ac. Streets are an estimate of about 1,600 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots."
+    },
+    {
+     "item": "4",
+     "case": "PZRZ26-00011",
+     "type": "Rezoning",
+     "title": "6375 Montana (C-2 to C-4)",
+     "location": "6375 Montana Ave.",
+     "district": "3",
+     "acres": 1.16,
+     "source": "Legistar staff report",
+     "notes": "Commercial rezoning on 1.16 ac; no building area."
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00031",
+     "type": "Subdivision",
+     "title": "Upper Valley Ranch Unit Two",
+     "location": "North of Borderland Rd. and West of Westside Dr.",
+     "district": "ETJ",
+     "acres": 25.69,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "74 residential lots."
+    },
+    {
+     "item": "6",
+     "case": "PZDS26-00016",
+     "type": "Detailed site plan",
+     "title": "3690 N Zaragoza",
+     "location": "3690 N. Zaragoza Rd.",
+     "district": "5",
+     "acres": 3.54,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Commercial site plan, no building area stated"
+    },
+    {
+     "item": "7",
+     "case": "PZST26-00006",
+     "type": "Special permit",
+     "title": "8009 Mitzie Ram",
+     "location": "8009 Mitzie Ram Pl.",
+     "district": "2",
+     "acres": 0.18,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Single infill lot"
+    }
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00023",
+     "type": "Resubdivision",
+     "title": "Tierra del Este GMU Unit One",
+     "location": "North of Pebble Hills Blvd. and West of John Hayes St.",
+     "district": "5",
+     "acres": 16.63,
+     "source": "Legistar staff report",
+     "notes": "One commercial lot on 16.6 ac; no building area."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00022",
+     "type": "Subdivision",
+     "title": "Sarita Lane Subdivision",
+     "location": "South of Canutillo La Union Ave. and West of Strahan Rd.",
+     "district": "",
+     "acres": 21.11,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 5
+     },
+     "notes": "Five single-family lots (1.87 ac and up) on 21.11 ac. The staff report lists no council district, so whether it is inside city limits is unclear; not scored until that is confirmed.",
+     "scorable": false,
+     "statusLabel": "Needs input",
+     "reason": "City limits status unclear"
+    }
+   ]
+  },
+  {
+   "date": "2026-05-21",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "PZDS25-00018",
+     "type": "Detailed site plan",
+     "title": "1100 Pendale",
+     "location": "1100 Pendale Rd.",
+     "district": "7",
+     "acres": 2.19,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Expansion of an existing industrial use"
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00019",
+     "type": "Subdivision",
+     "title": "Sadova Logistics Subdivision",
+     "location": "North of Pellicano Dr. and East of Joe Battle Blvd.",
+     "district": "ETJ",
+     "acres": 9.988,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "Two non-residential lots."
+    },
+    {
+     "item": "4",
+     "case": "SUET26-00001",
+     "type": "Easement vacation",
+     "title": "12462 Paseo Lago easement vacation",
+     "location": "South of Paseo Lago Dr. and East of Paseo Grande",
+     "district": "6",
+     "acres": 0.012,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Easement vacation"
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00028",
+     "type": "Subdivision",
+     "title": "Emerald Park Unit Six",
+     "location": "South of Eastlake Blvd. and East of Peyton Dr.",
+     "district": "ETJ",
+     "acres": 51.03,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "225 single-family lots."
+    }
+   ]
+  },
+  {
+   "date": "2026-05-07",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSC26-00001",
+     "type": "Street vacation",
+     "title": "Montecillo Unit Eleven Replat I",
+     "location": "North of Interstate 10 and West of Mesa St.",
+     "district": "8",
+     "acres": 2.88,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Right-of-way vacation"
+    }
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "PSEN26-00001",
+     "type": "Plat extension",
+     "title": "Tierra del Este Unit Ninety Three extension",
+     "location": "South of Edgemere Blvd. and East of Tim Floyd St.",
+     "district": "1",
+     "acres": 174.392,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Time extension on an approved plat"
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00017",
+     "type": "Subdivision",
+     "title": "6017 Strahan",
+     "location": "South of Artcraft Rd. and East of Upper Valley Rd.",
+     "district": "1",
+     "acres": 2.6,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 1
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "One residential lot on 2.6 ac with access from Strahan Rd. Home value uses the Upper West Side median (assumption)."
+    },
+    {
+     "item": "4",
+     "case": "SUSU26-00020",
+     "type": "Subdivision",
+     "title": "Hacienda del Rio Unit Two",
+     "location": "North of Borderland Rd. and East of Strahan Rd.",
+     "district": "ETJ",
+     "acres": 39.53,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "About 90 residential lots."
+    },
+    {
+     "item": "5",
+     "case": "SUSU25-00073",
+     "type": "Right-of-way dedication",
+     "title": "Albert Saab Subdivision",
+     "location": "South of Gateway East Blvd. and East of Lee Trevino Dr.",
+     "district": "7",
+     "acres": 1.43,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Street right-of-way dedication"
+    },
+    {
+     "item": "6",
+     "case": "PZRZ26-00005",
+     "type": "Rezoning",
+     "title": "Saint Dominic (R-3 to C-1)",
+     "location": "Generally North of Vista del Sol Dr. and West of Joe Battle Blvd.",
+     "district": "6",
+     "acres": 0.87,
+     "source": "Legistar staff report",
+     "notes": "Medical office on 0.87 ac; no building area."
+    },
+    {
+     "item": "7",
+     "case": "PZRZ25-00029",
+     "type": "Rezoning",
+     "title": "Americas and Rancho del Rey (A-O to C-4)",
+     "location": "Generally Southeast of Americas Ave. and Northeast of N. Loop Dr.",
+     "district": "6",
+     "acres": 24.61,
+     "source": "Legistar staff report",
+     "notes": "Commercial rezoning on 24.61 ac; no building area."
+    }
+   ]
+  },
+  {
+   "date": "2026-04-09",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU25-00108",
+     "type": "Right-of-way dedication",
+     "title": "Harmony Education Foundation Replat",
+     "location": "North of Sun Valley Dr. and West of Dyer St.",
+     "district": "4",
+     "acres": 1.6,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Street right-of-way dedication"
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00016",
+     "type": "Right-of-way dedication",
+     "title": "Mesquite Hills 7 Replat A",
+     "location": "South of Gateway North Blvd. and East of Mesquite Hill Dr.",
+     "district": "4",
+     "acres": 0.03,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Turn-lane right-of-way"
+    },
+    {
+     "item": "4",
+     "case": "SUSU25-00111",
+     "type": "Resubdivision",
+     "title": "Hueco View Acres Replat E",
+     "location": "South of Edgemere Blvd. and East of George Dieter Dr.",
+     "district": "6",
+     "acres": 0.1981,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Removes a ponding requirement on one lot"
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00010",
+     "type": "Subdivision",
+     "title": "Carrollton Estates Unit One",
+     "location": "Extraterritorial Jurisdiction",
+     "district": "ETJ",
+     "acres": 111.04,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "515 single-family lots."
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00015",
+     "type": "Subdivision",
+     "title": "West River Manor Unit One",
+     "location": "North of Borderland Rd. and East of Strahan Rd.",
+     "district": "ETJ",
+     "acres": 16.85,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "47 single-family lots."
+    },
+    {
+     "item": "7",
+     "case": "PZST25-00020",
+     "type": "Special permit",
+     "title": "7024 Cielo Vista",
+     "location": "7024 Cielo Vista Dr.",
+     "district": "3",
+     "acres": 13.23,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Governmental use in an existing building"
+    }
+   ]
+  },
+  {
+   "date": "2026-03-26",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00012",
+     "type": "Major combination",
+     "title": "Campo del Sol Unit 3A",
+     "location": "South of Stan Roberts Sr Ave. and West of McCombs St.",
+     "district": "4",
+     "acres": 20.8,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 111
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 4400,
+       "width": 32
+      }
+     ],
+     "notes": "111 single-family lots on 20.8 ac. Streets are an estimate: about 40 ft of street per lot (similar to the Price Brothers and Vista del Norte plats), so about 4,400 ft of 32 ft street. Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "3",
+     "case": "SUSU26-00018",
+     "type": "Right-of-way dedication",
+     "title": "Cevallia Avenue",
+     "location": "South of Vista Del Sol Dr. and East of Joe Battle Blvd.",
+     "district": "7",
+     "acres": 1.26,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Street right-of-way dedication"
+    },
+    {
+     "item": "4",
+     "case": "PZRZ25-00031",
+     "type": "Rezoning",
+     "title": "1401 N. Mesa (A-3 to C-1)",
+     "location": "1401 N. Mesa St.",
+     "district": "8",
+     "acres": 0.73,
+     "source": "Legistar staff report",
+     "notes": "Restaurant on 0.73 ac; no building area."
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00005",
+     "type": "Resubdivision",
+     "title": "Sierra Crest Replat I",
+     "location": "North of Schuster Ave. and East of Stanton St.",
+     "district": "8",
+     "acres": 15.64,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 3
+     },
+     "noNewStreets": true,
+     "notes": "Three residential lots (0.31 to 9.28 ac) plus open space on 15.64 ac, scored as 3 homes with no new public streets. Home value uses the model default; large lots would likely sell for more."
+    },
+    {
+     "item": "6",
+     "case": "PZRZ25-00012",
+     "type": "Rezoning",
+     "title": "7321 North Loop (R-F to C-2)",
+     "location": "7321 North Loop Dr.",
+     "district": "3",
+     "acres": 13.1,
+     "source": "Legistar staff report",
+     "notes": "Office warehouses on 13.1 ac; no building area."
+    }
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU26-00007",
+     "type": "Subdivision",
+     "title": "Hueco Bolson Subdivision Replat A",
+     "location": "West of Doniphan Dr. and North of Artcraft Rd.",
+     "district": "ETJ",
+     "acres": 7.88,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "Three non-residential lots."
+    },
+    {
+     "item": "3",
+     "case": "PZDS26-00006",
+     "type": "Detailed site plan",
+     "title": "Pebble Hills and Zaragoza (site plan)",
+     "location": "South of Pebble Hills Blvd. and West of N. Zaragoza Rd.",
+     "district": "5",
+     "acres": 3.5,
+     "source": "Legistar staff report",
+     "notes": "Multifamily on 3.5 ac; no unit count."
+    },
+    {
+     "item": "4",
+     "case": "SUSU25-00047",
+     "type": "Subdivision",
+     "title": "North Goza Subdivision",
+     "location": "North of Zaragoza Rd. and West of North Loop Dr.",
+     "district": "7",
+     "acres": 7.0,
+     "source": "Legistar staff report",
+     "notes": "Two commercial lots on 7 ac; no building area."
+    },
+    {
+     "item": "5",
+     "case": "SUSU26-00008",
+     "type": "Major preliminary",
+     "title": "Vista del Norte Estates Unit Five",
+     "location": "South of Patriot Blvd. and West of Dyer St.",
+     "district": "4",
+     "acres": 108.79,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 550
+     },
+     "unitVal": {
+      "sfd": 239725
+     },
+     "segs": [
+      {
+       "type": "street",
+       "len": 22500,
+       "width": 32
+      }
+     ],
+     "notes": "550 single-family lots on 108.79 ac. Streets are an estimate: Unit Six's plat works out to about 41 ft of street per lot, so about 22,500 ft of 32 ft street here (not measured from this plat). Home value uses the North East median (area match is an assumption)."
+    },
+    {
+     "item": "6",
+     "case": "SUSU26-00009",
+     "type": "Resubdivision",
+     "title": "Spanish Courts Replat A",
+     "location": "North of Gomez Rd. and West of Westside Dr.",
+     "district": "1",
+     "acres": 1.06,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 3
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "noNewStreets": true,
+     "notes": "Replat of 1.06 ac into 3 single-family lots (0.29 to 0.47 ac), scored with no new public streets. Home value uses the Upper West Side median (assumption)."
+    }
+   ]
+  },
+  {
+   "date": "2026-02-26",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU25-00095",
+     "type": "Subdivision",
+     "title": "Spare Feet Unit One",
+     "location": "South of Pellicano Dr. and West of Darrington Rd.",
+     "district": "ETJ",
+     "acres": 15.44,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "One non-residential lot."
+    },
+    {
+     "item": "3",
+     "case": "PZRZ25-00023",
+     "type": "Rezoning",
+     "title": "Transmountain and Desert Blvd rezoning (R-5 to C-3)",
+     "location": "Generally East of North Desert Blvd. and North of Transmountain Rd.",
+     "district": "1",
+     "acres": 9.38,
+     "source": "Legistar staff report",
+     "notes": "Commercial rezoning on 9.38 ac; no building area."
+    }
+   ]
+  },
+  {
+   "date": "2026-02-12",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "SUSU25-00099",
+     "type": "Subdivision",
+     "title": "Hills Green Hills Subdivision",
+     "location": "South of Pebble Hills Dr. and West of Zaragoza Rd.",
+     "district": "5",
+     "acres": 3.5,
+     "source": "Legistar staff report",
+     "notes": "One residential/multifamily lot on 3.5 ac; no unit count."
+    },
+    {
+     "item": "3",
+     "case": "SUSU25-00104",
+     "type": "Subdivision",
+     "title": "North Loop Village Apartments",
+     "location": "East of Yarbrough Dr. and North of North Loop Dr.",
+     "district": "7",
+     "acres": 7.45,
+     "source": "Legistar staff report",
+     "notes": "One multifamily lot on 7.45 ac; no unit count."
+    },
+    {
+     "item": "4",
+     "case": "SUSU25-00106",
+     "type": "Subdivision",
+     "title": "Emerald Heights Unit Four Replat A",
+     "location": "Emerald Heights, ETJ",
+     "district": "ETJ",
+     "acres": 0.28,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "statusLabel": "Outside city (ETJ)",
+     "reason": "Outside city limits: no City tax revenue unless annexed",
+     "notes": "One residential lot."
+    },
+    {
+     "item": "5",
+     "case": "SUSU25-00097",
+     "type": "Major combination",
+     "title": "Ardent Estates",
+     "location": "North of Westside Dr. and West of Upper Valley Rd.",
+     "district": "1",
+     "acres": 4.33,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 6
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "notes": "Six single-family lots (0.56 ac and up) on 4.33 ac; street lengths are not in the staff report. Home value uses the Upper West Side median (assumption)."
+    },
+    {
+     "item": "6",
+     "case": "SUSU25-00105",
+     "type": "Subdivision",
+     "title": "Pebble Hills Medical 2",
+     "location": "South of Pebble Hills Dr. and West of Zaragoza Rd.",
+     "district": "5",
+     "acres": 12.08,
+     "source": "Legistar staff report",
+     "notes": "One apartment lot (2.76 ac) and one commercial lot (9.32 ac); no building sizes."
+    },
+    {
+     "item": "7",
+     "case": "SUSU25-00096",
+     "type": "Resubdivision",
+     "title": "Lomas del Oeste Replat A",
+     "location": "North of Redd Rd. and West of Resler Dr.",
+     "district": "1",
+     "acres": 4.49,
+     "source": "Legistar staff report",
+     "notes": "Two commercial lots on 4.49 ac; no building area."
+    },
+    {
+     "item": "8",
+     "case": "PZRZ25-00026",
+     "type": "Rezoning",
+     "title": "Gateway South and Edgar Park (R-4 to A-2)",
+     "location": "North of Edgar Park Ave. and west of Gateway South Blvd",
+     "district": "2",
+     "acres": 0.54,
+     "source": "Legistar staff report",
+     "notes": "Multifamily on 0.54 ac; no unit count."
+    },
+    {
+     "item": "9",
+     "case": "PZRZ25-00020",
+     "type": "Rezoning",
+     "title": "210 Lee (M-1 to C-4)",
+     "location": "210 N. Lee St.",
+     "district": "8",
+     "acres": 2.11,
+     "source": "Legistar staff report",
+     "notes": "Commercial rezoning on 2.11 ac; no building area."
+    }
+   ]
+  },
+  {
+   "date": "2026-01-29",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "2",
+     "case": "PSEN25-00007",
+     "type": "Plat extension",
+     "title": "Mercury Street Subdivision extension",
+     "location": "South of Moonlight Ave. and west of US-54",
+     "district": "2",
+     "acres": 1.153,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Time extension on an approved plat"
+    },
+    {
+     "item": "3",
+     "case": "SUSU25-00081",
+     "type": "Major combination",
+     "title": "Ocotillo Estates Unit Six",
+     "location": "East of Redd Rd. and South of Transmountain Rd.",
+     "district": "1",
+     "acres": 21.1,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 11
+     },
+     "unitVal": {
+      "sfd": 372000
+     },
+     "notes": "11 residential lots (0.58 to 1.17 ac) on 21.10 ac; street lengths are not in the staff report. Home value uses the Upper West Side median (area match is an assumption)."
+    },
+    {
+     "item": "4",
+     "case": "PZRZ25-00019",
+     "type": "Rezoning",
+     "title": "529 Schwabe (reconsideration)",
+     "location": "529 Schwabe St.",
+     "district": "7",
+     "acres": 0.592,
+     "source": "Legistar staff report",
+     "program": {
+      "sfd": 1
+     },
+     "noNewStreets": true,
+     "notes": "Rezoning R-F to R-3A for one single-family dwelling on 0.592 ac; no new streets. Home value uses the model default."
+    },
+    {
+     "item": "5",
+     "case": "PZRZ25-00025",
+     "type": "Rezoning",
+     "title": "8612-8618 Neptune (R-4 to A-2)",
+     "location": "8612, 8614, 8616 and 8618 Neptune St.",
+     "district": "2",
+     "acres": 0.94,
+     "source": "Legistar staff report",
+     "notes": "Multifamily on 0.94 ac; the staff report gives no unit count."
+    },
+    {
+     "item": "6",
+     "case": "PZRZ25-00024",
+     "type": "Rezoning",
+     "title": "7912 North Loop (R-3 to S-D)",
+     "location": "7912 North Loop Dr.",
+     "district": "7",
+     "acres": 0.11,
+     "source": "Legistar staff report",
+     "notes": "Rezoning with a detailed site plan on 0.11 ac; use and size are not stated in the report text."
+    },
+    {
+     "item": "7",
+     "case": "PZST25-00012",
+     "type": "Special permit",
+     "title": "2000 Grandview",
+     "location": "2000 Grandview Ave.",
+     "district": "8",
+     "acres": 0.1,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Single infill lot"
+    },
+    {
+     "item": "8",
+     "case": "PZST25-00013",
+     "type": "Special permit",
+     "title": "3305 Hiawatha",
+     "location": "3305 Hiawatha Dr.",
+     "district": "6",
+     "acres": 0.24,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Setback reduction on an existing home"
+    },
+    {
+     "item": "9",
+     "case": "PZST24-00019",
+     "type": "Special permit",
+     "title": "2928 Pershing",
+     "location": "2928 Pershing Dr",
+     "district": "2",
+     "acres": 0.4,
+     "source": "Legistar staff report",
+     "scorable": false,
+     "reason": "Parking reduction for a restaurant use"
+    },
+    {
+     "item": "10",
+     "case": "PZDS25-00041",
+     "type": "Detailed site plan",
+     "title": "2611 John Hayes (apartments)",
+     "location": "2611 John Hayes St.",
+     "district": "5",
+     "acres": 2.59,
+     "source": "Legistar staff report",
+     "notes": "Multifamily on 2.59 ac; the staff report gives no unit count."
+    }
+   ]
+  },
+  {
+   "date": "2026-01-15",
+   "agendaUrl": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "items": [
+    {
+     "item": "1",
+     "case": "BC-1611",
+     "type": "Meeting",
+     "title": "January 15 meeting",
+     "scorable": false,
+     "reason": "No staff reports are posted on Legistar for this meeting"
     }
    ]
   }

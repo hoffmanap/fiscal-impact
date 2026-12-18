@@ -1162,22 +1162,295 @@
    "zone_to": "",
    "staff_rec": "",
    "outcome": "",
-   "notes": "Infill multifamily with a 100% parking reduction on 0.08 ac; the staff report does not state the unit count (see the site plan).",
+   "notes": "Special permit and site plan for a 12-unit, 3-story apartment building on 0.08 ac (3,600 sf lot, per the site plan) in the downtown area, with a 100% parking reduction. Priced at the new-apartment value.",
    "source": "BC-2849",
-   "units": 0,
+   "units": 12,
    "nonres_sf": 0,
-   "net_annual": null,
-   "net_lifecycle": null,
-   "net_stress": null,
-   "be_lifecycle": null,
-   "be_stress": null,
-   "street_replacement": null,
-   "before_resurf": null,
-   "net_per_acre": null,
-   "breakeven_value": null,
-   "street_basis": "",
-   "missing": "units or floor area",
-   "status": "Needs input"
+   "net_annual": 65,
+   "net_lifecycle": 65,
+   "net_stress": -3163,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 65,
+   "net_per_acre": 818,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 315,
+   "sm_net": -250,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 8558,
+       "n": "$1.61M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 217,
+       "n": "$21,714 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 109,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 65,
+     "inputs": {
+      "residents": 24,
+      "value": 1612200,
+      "service_hours": 486,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 8558,
+       "n": "$1.61M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 217,
+       "n": "$21,714 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 109,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 65,
+     "inputs": {
+      "residents": 24,
+      "value": 1612200,
+      "service_hours": 486,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 7703,
+       "n": "$1.61M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 217,
+       "n": "$21,714 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 109,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -3163,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -3163,
+     "inputs": {
+      "residents": 24,
+      "value": 1612200,
+      "service_hours": 486,
+      "lane_miles": 0
+     }
+    }
+   }
   },
   {
    "meeting": "2026-12-03",
@@ -4653,6 +4926,5779 @@
    "breakeven_value": null,
    "street_basis": "",
    "missing": "Presentation, not a development",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-08-27",
+   "item": "2",
+   "case_no": "SUSU26-00046",
+   "type": "Major combination",
+   "title": "Las Casitas de Montoya",
+   "location": "South of Artcraft Rd. and West of Desert Blvd.",
+   "district": "1",
+   "acres": 9.62,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "77 single-family lots, 5 open-area lots, a pond and a commercial lot on 9.62 ac. Streets are an estimate of about 2,800 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots.",
+   "source": "Legistar staff report",
+   "units": 77,
+   "nonres_sf": 0,
+   "net_annual": 30394,
+   "net_lifecycle": -5212,
+   "net_stress": -31674,
+   "be_lifecycle": 287234,
+   "be_stress": 357556,
+   "street_replacement": 35606,
+   "before_resurf": 47084,
+   "net_per_acre": 3159,
+   "breakeven_value": 203320,
+   "street_basis": "From plat: 2800 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 47958,
+   "sm_net": -874,
+   "resurfacing": 16690,
+   "lane_miles": 1.414,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 112387,
+       "n": "$21.17M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2851,
+       "n": "$285,150 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 16428,
+       "n": "3,117 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1426,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1112,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -55632,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -2308,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -5074,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -7700,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -12994,
+       "n": "1.41 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -3412,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -16690,
+       "n": "0.53 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 30394,
+     "inputs": {
+      "residents": 154,
+      "value": 21171227,
+      "service_hours": 3117,
+      "lane_miles": 1.41
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 112387,
+       "n": "$21.17M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2851,
+       "n": "$285,150 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 16428,
+       "n": "3,117 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1426,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1112,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -55632,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -2308,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -5074,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -7700,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -12994,
+       "n": "1.41 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -3412,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -16690,
+       "n": "0.53 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -35606,
+       "n": "1.41 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -5212,
+     "inputs": {
+      "residents": 154,
+      "value": 21171227,
+      "service_hours": 3117,
+      "lane_miles": 1.41
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 101149,
+       "n": "$21.17M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2851,
+       "n": "$285,150 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 16428,
+       "n": "3,117 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1426,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1112,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -55632,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -2308,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -20298,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -7700,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -12994,
+       "n": "1.41 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -3412,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -16690,
+       "n": "0.53 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -35606,
+       "n": "1.41 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -31674,
+     "inputs": {
+      "residents": 154,
+      "value": 21171227,
+      "service_hours": 3117,
+      "lane_miles": 1.41
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-08-27",
+   "item": "3",
+   "case_no": "PZDS26-00024",
+   "type": "Detailed site plan",
+   "title": "424 Redd",
+   "location": "424 Redd Road",
+   "district": "8",
+   "acres": 0.39,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Commercial site plan, no building area stated",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-08-27",
+   "item": "4",
+   "case_no": "SUSU26-00047",
+   "type": "Major combination",
+   "title": "Desert Bloom Casitas Subdivision",
+   "location": "South of Dyer St. and West of Railroad Dr.",
+   "district": "4",
+   "acres": 8.23,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "65 single-family lots (3,500 to 5,316 sf) on 8.23 ac. Streets are an estimate of about 2,340 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots.",
+   "source": "Legistar staff report",
+   "units": 65,
+   "nonres_sf": 0,
+   "net_annual": 25908,
+   "net_lifecycle": -3849,
+   "net_stress": -26187,
+   "be_lifecycle": 285695,
+   "be_stress": 355854,
+   "street_replacement": 29756,
+   "before_resurf": 39856,
+   "net_per_acre": 3148,
+   "breakeven_value": 202620,
+   "street_basis": "From plat: 2340 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 40594,
+   "sm_net": -738,
+   "resurfacing": 13948,
+   "lane_miles": 1.182,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 94873,
+       "n": "$17.87M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2407,
+       "n": "$240,711 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 13868,
+       "n": "2,631 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1204,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 939,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -46962,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1948,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -4284,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6500,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -10860,
+       "n": "1.18 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2881,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -13948,
+       "n": "0.44 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 25908,
+     "inputs": {
+      "residents": 130,
+      "value": 17871815,
+      "service_hours": 2631,
+      "lane_miles": 1.18
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 94873,
+       "n": "$17.87M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2407,
+       "n": "$240,711 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 13868,
+       "n": "2,631 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1204,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 939,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -46962,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1948,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -4284,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6500,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -10860,
+       "n": "1.18 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2881,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -13948,
+       "n": "0.44 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -29756,
+       "n": "1.18 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -3849,
+     "inputs": {
+      "residents": 130,
+      "value": 17871815,
+      "service_hours": 2631,
+      "lane_miles": 1.18
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 85385,
+       "n": "$17.87M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 2407,
+       "n": "$240,711 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 13868,
+       "n": "2,631 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1204,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 939,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -46962,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1948,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -17134,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -6500,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -10860,
+       "n": "1.18 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -2881,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -13948,
+       "n": "0.44 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -29756,
+       "n": "1.18 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -26187,
+     "inputs": {
+      "residents": 130,
+      "value": 17871815,
+      "service_hours": 2631,
+      "lane_miles": 1.18
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-08-27",
+   "item": "5",
+   "case_no": "PZDS26-00023",
+   "type": "Detailed site plan",
+   "title": "Montoya and Desert (small-lot site plan)",
+   "location": "North of Montoya Ln. and West of South Desert Blvd.",
+   "district": "1",
+   "acres": 8.425,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Single-family small-lot development on 8.4 ac; no lot count in the report text.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-08-27",
+   "item": "6",
+   "case_no": "PZST26-00012",
+   "type": "Special permit",
+   "title": "617 Meadowlark",
+   "location": "617 Meadowlark Dr.",
+   "district": "1",
+   "acres": 0.69,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Side setback reduction for a single home",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-08-13",
+   "item": "2",
+   "case_no": "SUSU26-00048",
+   "type": "Subdivision",
+   "title": "Skyview Estates Unit Six",
+   "location": "Extraterritorial Jurisdiction",
+   "district": "ETJ",
+   "acres": 49.75,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "186 single-family lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-08-13",
+   "item": "3",
+   "case_no": "SUSU26-00043",
+   "type": "Subdivision",
+   "title": "Mission Ridge Subdivision Unit One",
+   "location": "North of Rojas Dr. and West of Eastlake Blvd.",
+   "district": "ETJ",
+   "acres": 15.06,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Three non-residential lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-08-13",
+   "item": "4",
+   "case_no": "SUSU26-00045",
+   "type": "Subdivision",
+   "title": "Billy Rogers Arroyo Park",
+   "location": "East of Stanton St. and North of Schuster Ave.",
+   "district": "8",
+   "acres": 84.57,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Public park dedication",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-08-13",
+   "item": "5",
+   "case_no": "PZST25-00014",
+   "type": "Special permit",
+   "title": "2810 Sacramento",
+   "location": "2810 Sacramento Ave.",
+   "district": "2",
+   "acres": 0.12,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Single infill lot",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-07-30",
+   "item": "2",
+   "case_no": "SUSU26-00041",
+   "type": "Resubdivision",
+   "title": "Mulberry Estates",
+   "location": "West of Doniphan Dr. and South of Redd Rd.",
+   "district": "1",
+   "acres": 1.99,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Replat of 1.99 ac into 6 single-family lots (0.25 to 0.43 ac), scored with no new public streets. Home value uses the Upper West Side median (assumption).",
+   "source": "Legistar staff report",
+   "units": 6,
+   "nonres_sf": 0,
+   "net_annual": 7890,
+   "net_lifecycle": 7890,
+   "net_stress": 5519,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 7890,
+   "net_per_acre": 3965,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 7919,
+   "sm_net": -29,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 11849,
+       "n": "$2.23M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 301,
+       "n": "$30,062 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 1280,
+       "n": "243 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 150,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 87,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -4335,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -180,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -395,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -600,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -266,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 7890,
+     "inputs": {
+      "residents": 12,
+      "value": 2232000,
+      "service_hours": 243,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 11849,
+       "n": "$2.23M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 301,
+       "n": "$30,062 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 1280,
+       "n": "243 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 150,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 87,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -4335,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -180,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -395,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -600,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -266,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 7890,
+     "inputs": {
+      "residents": 12,
+      "value": 2232000,
+      "service_hours": 243,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 10664,
+       "n": "$2.23M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 301,
+       "n": "$30,062 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 1280,
+       "n": "243 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 150,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 87,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -4335,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -180,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -1582,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -600,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -266,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 5519,
+     "inputs": {
+      "residents": 12,
+      "value": 2232000,
+      "service_hours": 243,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-07-30",
+   "item": "3",
+   "case_no": "SUSU26-00044",
+   "type": "Resubdivision",
+   "title": "Mijares Subdivision",
+   "location": "North of Cesar Chavez Memorial Highway and West of Alameda",
+   "district": "7",
+   "acres": 0.97,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Replat of 0.97 ac into 4 residential lots with a right-of-way dedication, scored with no new public streets. Home value uses the model default.",
+   "source": "Legistar staff report",
+   "units": 4,
+   "nonres_sf": 0,
+   "net_annual": 3121,
+   "net_lifecycle": 3121,
+   "net_stress": 1746,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 3121,
+   "net_per_acre": 3217,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 3166,
+   "sm_net": -45,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5838,
+       "n": "$1.10M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 148,
+       "n": "$14,813 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 853,
+       "n": "162 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 74,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 58,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2890,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -120,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -264,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -177,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 3121,
+     "inputs": {
+      "residents": 8,
+      "value": 1099804,
+      "service_hours": 162,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5838,
+       "n": "$1.10M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 148,
+       "n": "$14,813 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 853,
+       "n": "162 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 74,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 58,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2890,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -120,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -264,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -177,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 3121,
+     "inputs": {
+      "residents": 8,
+      "value": 1099804,
+      "service_hours": 162,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5254,
+       "n": "$1.10M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 148,
+       "n": "$14,813 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 853,
+       "n": "162 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 74,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 58,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2890,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -120,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -1054,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -177,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 1746,
+     "inputs": {
+      "residents": 8,
+      "value": 1099804,
+      "service_hours": 162,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-07-30",
+   "item": "4",
+   "case_no": "PZDS26-00021",
+   "type": "Detailed site plan",
+   "title": "710 N Americas",
+   "location": "710 N. Americas Ave.",
+   "district": "6",
+   "acres": 7.58,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Commercial site plan, no building area stated",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-07-16",
+   "item": "2",
+   "case_no": "SUSU26-00025",
+   "type": "Subdivision",
+   "title": "Cantera Commercial Center 1",
+   "location": "South of Pebble Hills Blvd. and West of Joe Battle Blvd.",
+   "district": "6",
+   "acres": 63.38,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Two commercial lots on 63.4 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "2",
+   "case_no": "SUSU26-00035",
+   "type": "Major combination",
+   "title": "Campo del Sol Phase 3",
+   "location": "West of McCombs St. and North of Gateway South Blvd.",
+   "district": "4",
+   "acres": 90.176,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "454 single-family lots on 90.18 ac. Streets are an estimate: about 40 ft of street per lot, so about 18,200 ft of 32 ft street (not measured from the plat). Home value uses the North East median (area match is an assumption).",
+   "source": "Legistar staff report",
+   "units": 454,
+   "nonres_sf": 0,
+   "net_annual": 73151,
+   "net_lifecycle": -158286,
+   "net_stress": -305819,
+   "be_lifecycle": 302994,
+   "be_stress": 374997,
+   "street_replacement": 231437,
+   "before_resurf": 181637,
+   "net_per_acre": 811,
+   "breakeven_value": 210485,
+   "street_basis": "From plat: 18200 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 187870,
+   "sm_net": -6232,
+   "resurfacing": 108486,
+   "lane_miles": 9.192,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 577751,
+       "n": "$108.84M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 14659,
+       "n": "$1,465,873 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 96860,
+       "n": "18,375 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 7329,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 6558,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -328011,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -13608,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -29919,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -45400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -84463,
+       "n": "9.19 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -20120,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -108486,
+       "n": "3.45 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 73151,
+     "inputs": {
+      "residents": 908,
+      "value": 108835150,
+      "service_hours": 18375,
+      "lane_miles": 9.19
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 577751,
+       "n": "$108.84M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 14659,
+       "n": "$1,465,873 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 96860,
+       "n": "18,375 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 7329,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 6558,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -328011,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -13608,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -29919,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -45400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -84463,
+       "n": "9.19 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -20120,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -108486,
+       "n": "3.45 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -231437,
+       "n": "9.19 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -158286,
+     "inputs": {
+      "residents": 908,
+      "value": 108835150,
+      "service_hours": 18375,
+      "lane_miles": 9.19
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 519976,
+       "n": "$108.84M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 14659,
+       "n": "$1,465,873 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 96860,
+       "n": "18,375 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 7329,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 6558,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -328011,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -13608,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -119677,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -45400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -84463,
+       "n": "9.19 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -20120,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -108486,
+       "n": "3.45 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -231437,
+       "n": "9.19 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -305819,
+     "inputs": {
+      "residents": 908,
+      "value": 108835150,
+      "service_hours": 18375,
+      "lane_miles": 9.19
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "3",
+   "case_no": "SUSU26-00037",
+   "type": "Resubdivision",
+   "title": "Vista del Sol Unit 107 replat",
+   "location": "South of Vista Del Sol Dr. and West of Joe Battle Blvd.",
+   "district": "6",
+   "acres": 21.065,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Easement updates on existing lots",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "4",
+   "case_no": "PZDS26-00014",
+   "type": "Detailed site plan",
+   "title": "7345 Dewberry (townhomes)",
+   "location": "7345 Dewberry Dr.",
+   "district": "1",
+   "acres": 6.85,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Single-family attached homes on 6.85 ac; the staff report gives no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "5",
+   "case_no": "PZDS25-00029",
+   "type": "Detailed site plan",
+   "title": "11412 Montana",
+   "location": "11412 Montana Ave.",
+   "district": "6",
+   "acres": 6,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Commercial site plan, no building area stated",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "6",
+   "case_no": "SUSU26-00036",
+   "type": "Subdivision",
+   "title": "Montana Market",
+   "location": "North of Montana Ave. and West of Airway Blvd.",
+   "district": "3",
+   "acres": 11.6,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Four commercial lots on 11.6 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-07-02",
+   "item": "7",
+   "case_no": "PZST25-00021",
+   "type": "Special permit",
+   "title": "12230 Pine Springs",
+   "location": "12230 Pine Springs Dr.",
+   "district": "6",
+   "acres": 2.87,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Helistop at an existing fire station",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "2",
+   "case_no": "SUSU26-00032",
+   "type": "Major combination",
+   "title": "Sun Ridge Unit Sixteen",
+   "location": "South of Montwood Blvd. and East of Sun Fire Blvd.",
+   "district": "5",
+   "acres": 2.56,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "12 residential lots (6,343 to 8,932 sf) on 2.56 ac. Streets are an estimate of about 480 ft of 32 ft street (40 ft per lot). Home value uses the model default.",
+   "source": "Legistar staff report",
+   "units": 12,
+   "nonres_sf": 0,
+   "net_annual": 4274,
+   "net_lifecycle": -1830,
+   "net_stress": -5954,
+   "be_lifecycle": 302622,
+   "be_stress": 374584,
+   "street_replacement": 6104,
+   "before_resurf": 7135,
+   "net_per_acre": 1670,
+   "breakeven_value": 210316,
+   "street_basis": "From plat: 480 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 7272,
+   "sm_net": -136,
+   "resurfacing": 2861,
+   "lane_miles": 0.242,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 17515,
+       "n": "$3.30M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 444,
+       "n": "$44,439 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 222,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -2228,
+       "n": "0.24 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -2861,
+       "n": "0.09 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 4274,
+     "inputs": {
+      "residents": 24,
+      "value": 3299412,
+      "service_hours": 486,
+      "lane_miles": 0.24
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 17515,
+       "n": "$3.30M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 444,
+       "n": "$44,439 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 222,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -2228,
+       "n": "0.24 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -2861,
+       "n": "0.09 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -6104,
+       "n": "0.24 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -1830,
+     "inputs": {
+      "residents": 24,
+      "value": 3299412,
+      "service_hours": 486,
+      "lane_miles": 0.24
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 15763,
+       "n": "$3.30M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 444,
+       "n": "$44,439 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 2560,
+       "n": "486 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 222,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 173,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -8670,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -360,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -3163,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -1200,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -2228,
+       "n": "0.24 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -532,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -2861,
+       "n": "0.09 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -6104,
+       "n": "0.24 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -5954,
+     "inputs": {
+      "residents": 24,
+      "value": 3299412,
+      "service_hours": 486,
+      "lane_miles": 0.24
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "3",
+   "case_no": "SUSU26-00034",
+   "type": "Major combination",
+   "title": "Dewberry Springs Subdivision",
+   "location": "East of Resler Dr. and North of Transmountain Rd.",
+   "district": "1",
+   "acres": 6.84,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "44 small lots (3,268 to 5,986 sf) on 6.84 ac. Streets are an estimate of about 1,600 ft of 32 ft street (36 ft per lot). Home value uses the model default because of the small lots.",
+   "source": "Legistar staff report",
+   "units": 44,
+   "nonres_sf": 0,
+   "net_annual": 17368,
+   "net_lifecycle": -2978,
+   "net_stress": -18099,
+   "be_lifecycle": 287234,
+   "be_stress": 357556,
+   "street_replacement": 20346,
+   "before_resurf": 26905,
+   "net_per_acre": 2539,
+   "breakeven_value": 203320,
+   "street_basis": "From plat: 1600 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 27405,
+   "sm_net": -500,
+   "resurfacing": 9537,
+   "lane_miles": 0.808,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 64221,
+       "n": "$12.10M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 1629,
+       "n": "$162,943 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 9387,
+       "n": "1,781 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 815,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 636,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -31790,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1319,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -2900,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -4400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -7425,
+       "n": "0.81 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -1950,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -9537,
+       "n": "0.30 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 17368,
+     "inputs": {
+      "residents": 88,
+      "value": 12097844,
+      "service_hours": 1781,
+      "lane_miles": 0.81
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 64221,
+       "n": "$12.10M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 1629,
+       "n": "$162,943 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 9387,
+       "n": "1,781 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 815,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 636,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -31790,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1319,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -2900,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -4400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -7425,
+       "n": "0.81 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -1950,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -9537,
+       "n": "0.30 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -20346,
+       "n": "0.81 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -2978,
+     "inputs": {
+      "residents": 88,
+      "value": 12097844,
+      "service_hours": 1781,
+      "lane_miles": 0.81
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 57799,
+       "n": "$12.10M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 1629,
+       "n": "$162,943 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 9387,
+       "n": "1,781 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 815,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 636,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -31790,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -1319,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -11599,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -4400,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -7425,
+       "n": "0.81 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -1950,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -9537,
+       "n": "0.30 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -20346,
+       "n": "0.81 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -18099,
+     "inputs": {
+      "residents": 88,
+      "value": 12097844,
+      "service_hours": 1781,
+      "lane_miles": 0.81
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "4",
+   "case_no": "PZRZ26-00011",
+   "type": "Rezoning",
+   "title": "6375 Montana (C-2 to C-4)",
+   "location": "6375 Montana Ave.",
+   "district": "3",
+   "acres": 1.16,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Commercial rezoning on 1.16 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "5",
+   "case_no": "SUSU26-00031",
+   "type": "Subdivision",
+   "title": "Upper Valley Ranch Unit Two",
+   "location": "North of Borderland Rd. and West of Westside Dr.",
+   "district": "ETJ",
+   "acres": 25.69,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "74 residential lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "6",
+   "case_no": "PZDS26-00016",
+   "type": "Detailed site plan",
+   "title": "3690 N Zaragoza",
+   "location": "3690 N. Zaragoza Rd.",
+   "district": "5",
+   "acres": 3.54,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Commercial site plan, no building area stated",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-06-18",
+   "item": "7",
+   "case_no": "PZST26-00006",
+   "type": "Special permit",
+   "title": "8009 Mitzie Ram",
+   "location": "8009 Mitzie Ram Pl.",
+   "district": "2",
+   "acres": 0.18,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Single infill lot",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-06-04",
+   "item": "2",
+   "case_no": "SUSU26-00023",
+   "type": "Resubdivision",
+   "title": "Tierra del Este GMU Unit One",
+   "location": "North of Pebble Hills Blvd. and West of John Hayes St.",
+   "district": "5",
+   "acres": 16.63,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One commercial lot on 16.6 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-06-04",
+   "item": "3",
+   "case_no": "SUSU26-00022",
+   "type": "Subdivision",
+   "title": "Sarita Lane Subdivision",
+   "location": "South of Canutillo La Union Ave. and West of Strahan Rd.",
+   "district": "",
+   "acres": 21.11,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Five single-family lots (1.87 ac and up) on 21.11 ac. The staff report lists no council district, so whether it is inside city limits is unclear; not scored until that is confirmed.",
+   "source": "Legistar staff report",
+   "units": 5,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "City limits status unclear",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-05-21",
+   "item": "2",
+   "case_no": "PZDS25-00018",
+   "type": "Detailed site plan",
+   "title": "1100 Pendale",
+   "location": "1100 Pendale Rd.",
+   "district": "7",
+   "acres": 2.19,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Expansion of an existing industrial use",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-05-21",
+   "item": "3",
+   "case_no": "SUSU26-00019",
+   "type": "Subdivision",
+   "title": "Sadova Logistics Subdivision",
+   "location": "North of Pellicano Dr. and East of Joe Battle Blvd.",
+   "district": "ETJ",
+   "acres": 9.988,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Two non-residential lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-05-21",
+   "item": "4",
+   "case_no": "SUET26-00001",
+   "type": "Easement vacation",
+   "title": "12462 Paseo Lago easement vacation",
+   "location": "South of Paseo Lago Dr. and East of Paseo Grande",
+   "district": "6",
+   "acres": 0.012,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Easement vacation",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-05-21",
+   "item": "5",
+   "case_no": "SUSU26-00028",
+   "type": "Subdivision",
+   "title": "Emerald Park Unit Six",
+   "location": "South of Eastlake Blvd. and East of Peyton Dr.",
+   "district": "ETJ",
+   "acres": 51.03,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "225 single-family lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-05-07",
+   "item": "2",
+   "case_no": "SUSC26-00001",
+   "type": "Street vacation",
+   "title": "Montecillo Unit Eleven Replat I",
+   "location": "North of Interstate 10 and West of Mesa St.",
+   "district": "8",
+   "acres": 2.88,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Right-of-way vacation",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "2",
+   "case_no": "PSEN26-00001",
+   "type": "Plat extension",
+   "title": "Tierra del Este Unit Ninety Three extension",
+   "location": "South of Edgemere Blvd. and East of Tim Floyd St.",
+   "district": "1",
+   "acres": 174.392,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Time extension on an approved plat",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "3",
+   "case_no": "SUSU26-00017",
+   "type": "Subdivision",
+   "title": "6017 Strahan",
+   "location": "South of Artcraft Rd. and East of Upper Valley Rd.",
+   "district": "1",
+   "acres": 2.6,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One residential lot on 2.6 ac with access from Strahan Rd. Home value uses the Upper West Side median (assumption).",
+   "source": "Legistar staff report",
+   "units": 1,
+   "nonres_sf": 0,
+   "net_annual": 1315,
+   "net_lifecycle": 1315,
+   "net_stress": 920,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 1315,
+   "net_per_acre": 506,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 1320,
+   "sm_net": -5,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1975,
+       "n": "$0.37M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 50,
+       "n": "$5,010 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 25,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -66,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 1315,
+     "inputs": {
+      "residents": 2,
+      "value": 372000,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1975,
+       "n": "$0.37M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 50,
+       "n": "$5,010 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 25,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -66,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 1315,
+     "inputs": {
+      "residents": 2,
+      "value": 372000,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1777,
+       "n": "$0.37M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 50,
+       "n": "$5,010 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 25,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -264,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 920,
+     "inputs": {
+      "residents": 2,
+      "value": 372000,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "4",
+   "case_no": "SUSU26-00020",
+   "type": "Subdivision",
+   "title": "Hacienda del Rio Unit Two",
+   "location": "North of Borderland Rd. and East of Strahan Rd.",
+   "district": "ETJ",
+   "acres": 39.53,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "About 90 residential lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "5",
+   "case_no": "SUSU25-00073",
+   "type": "Right-of-way dedication",
+   "title": "Albert Saab Subdivision",
+   "location": "South of Gateway East Blvd. and East of Lee Trevino Dr.",
+   "district": "7",
+   "acres": 1.43,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Street right-of-way dedication",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "6",
+   "case_no": "PZRZ26-00005",
+   "type": "Rezoning",
+   "title": "Saint Dominic (R-3 to C-1)",
+   "location": "Generally North of Vista del Sol Dr. and West of Joe Battle Blvd.",
+   "district": "6",
+   "acres": 0.87,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Medical office on 0.87 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-04-23",
+   "item": "7",
+   "case_no": "PZRZ25-00029",
+   "type": "Rezoning",
+   "title": "Americas and Rancho del Rey (A-O to C-4)",
+   "location": "Generally Southeast of Americas Ave. and Northeast of N. Loop Dr.",
+   "district": "6",
+   "acres": 24.61,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Commercial rezoning on 24.61 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "2",
+   "case_no": "SUSU25-00108",
+   "type": "Right-of-way dedication",
+   "title": "Harmony Education Foundation Replat",
+   "location": "North of Sun Valley Dr. and West of Dyer St.",
+   "district": "4",
+   "acres": 1.6,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Street right-of-way dedication",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "3",
+   "case_no": "SUSU26-00016",
+   "type": "Right-of-way dedication",
+   "title": "Mesquite Hills 7 Replat A",
+   "location": "South of Gateway North Blvd. and East of Mesquite Hill Dr.",
+   "district": "4",
+   "acres": 0.03,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Turn-lane right-of-way",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "4",
+   "case_no": "SUSU25-00111",
+   "type": "Resubdivision",
+   "title": "Hueco View Acres Replat E",
+   "location": "South of Edgemere Blvd. and East of George Dieter Dr.",
+   "district": "6",
+   "acres": 0.1981,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Removes a ponding requirement on one lot",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "5",
+   "case_no": "SUSU26-00010",
+   "type": "Subdivision",
+   "title": "Carrollton Estates Unit One",
+   "location": "Extraterritorial Jurisdiction",
+   "district": "ETJ",
+   "acres": 111.04,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "515 single-family lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "6",
+   "case_no": "SUSU26-00015",
+   "type": "Subdivision",
+   "title": "West River Manor Unit One",
+   "location": "North of Borderland Rd. and East of Strahan Rd.",
+   "district": "ETJ",
+   "acres": 16.85,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "47 single-family lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-04-09",
+   "item": "7",
+   "case_no": "PZST25-00020",
+   "type": "Special permit",
+   "title": "7024 Cielo Vista",
+   "location": "7024 Cielo Vista Dr.",
+   "district": "3",
+   "acres": 13.23,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Governmental use in an existing building",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-03-26",
+   "item": "2",
+   "case_no": "SUSU26-00012",
+   "type": "Major combination",
+   "title": "Campo del Sol Unit 3A",
+   "location": "South of Stan Roberts Sr Ave. and West of McCombs St.",
+   "district": "4",
+   "acres": 20.8,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "111 single-family lots on 20.8 ac. Streets are an estimate: about 40 ft of street per lot (similar to the Price Brothers and Vista del Norte plats), so about 4,400 ft of 32 ft street. Home value uses the North East median (area match is an assumption).",
+   "source": "Legistar staff report",
+   "units": 111,
+   "nonres_sf": 0,
+   "net_annual": 18413,
+   "net_lifecycle": -37539,
+   "net_stress": -73610,
+   "be_lifecycle": 301097,
+   "be_stress": 372897,
+   "street_replacement": 55952,
+   "before_resurf": 44640,
+   "net_per_acre": 885,
+   "breakeven_value": 209623,
+   "street_basis": "From plat: 4400 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 46164,
+   "sm_net": -1524,
+   "resurfacing": 26227,
+   "lane_miles": 2.222,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 141256,
+       "n": "$26.61M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3584,
+       "n": "$358,396 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 23682,
+       "n": "4,493 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1792,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1603,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -80196,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -3327,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -7315,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -11100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -20420,
+       "n": "2.22 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -4919,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -26227,
+       "n": "0.83 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 18413,
+     "inputs": {
+      "residents": 222,
+      "value": 26609475,
+      "service_hours": 4493,
+      "lane_miles": 2.22
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 141256,
+       "n": "$26.61M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3584,
+       "n": "$358,396 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 23682,
+       "n": "4,493 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1792,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1603,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -80196,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -3327,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -7315,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -11100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -20420,
+       "n": "2.22 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -4919,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -26227,
+       "n": "0.83 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -55952,
+       "n": "2.22 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -37539,
+     "inputs": {
+      "residents": 222,
+      "value": 26609475,
+      "service_hours": 4493,
+      "lane_miles": 2.22
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 127131,
+       "n": "$26.61M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 3584,
+       "n": "$358,396 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 23682,
+       "n": "4,493 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 1792,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 1603,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -80196,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -3327,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -29260,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -11100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -20420,
+       "n": "2.22 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -4919,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -26227,
+       "n": "0.83 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -55952,
+       "n": "2.22 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -73610,
+     "inputs": {
+      "residents": 222,
+      "value": 26609475,
+      "service_hours": 4493,
+      "lane_miles": 2.22
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-03-26",
+   "item": "3",
+   "case_no": "SUSU26-00018",
+   "type": "Right-of-way dedication",
+   "title": "Cevallia Avenue",
+   "location": "South of Vista Del Sol Dr. and East of Joe Battle Blvd.",
+   "district": "7",
+   "acres": 1.26,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Street right-of-way dedication",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-03-26",
+   "item": "4",
+   "case_no": "PZRZ25-00031",
+   "type": "Rezoning",
+   "title": "1401 N. Mesa (A-3 to C-1)",
+   "location": "1401 N. Mesa St.",
+   "district": "8",
+   "acres": 0.73,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Restaurant on 0.73 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-03-26",
+   "item": "5",
+   "case_no": "SUSU26-00005",
+   "type": "Resubdivision",
+   "title": "Sierra Crest Replat I",
+   "location": "North of Schuster Ave. and East of Stanton St.",
+   "district": "8",
+   "acres": 15.64,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Three residential lots (0.31 to 9.28 ac) plus open space on 15.64 ac, scored as 3 homes with no new public streets. Home value uses the model default; large lots would likely sell for more.",
+   "source": "Legistar staff report",
+   "units": 3,
+   "nonres_sf": 0,
+   "net_annual": 2341,
+   "net_lifecycle": 2341,
+   "net_stress": 1310,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 2341,
+   "net_per_acre": 150,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 2375,
+   "sm_net": -34,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 4379,
+       "n": "$0.82M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 111,
+       "n": "$11,110 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 56,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -198,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 2341,
+     "inputs": {
+      "residents": 6,
+      "value": 824853,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 4379,
+       "n": "$0.82M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 111,
+       "n": "$11,110 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 56,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -198,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 2341,
+     "inputs": {
+      "residents": 6,
+      "value": 824853,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 3941,
+       "n": "$0.82M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 111,
+       "n": "$11,110 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 56,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 1310,
+     "inputs": {
+      "residents": 6,
+      "value": 824853,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-03-26",
+   "item": "6",
+   "case_no": "PZRZ25-00012",
+   "type": "Rezoning",
+   "title": "7321 North Loop (R-F to C-2)",
+   "location": "7321 North Loop Dr.",
+   "district": "3",
+   "acres": 13.1,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Office warehouses on 13.1 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-03-12",
+   "item": "2",
+   "case_no": "SUSU26-00007",
+   "type": "Subdivision",
+   "title": "Hueco Bolson Subdivision Replat A",
+   "location": "West of Doniphan Dr. and North of Artcraft Rd.",
+   "district": "ETJ",
+   "acres": 7.88,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Three non-residential lots.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-03-12",
+   "item": "3",
+   "case_no": "PZDS26-00006",
+   "type": "Detailed site plan",
+   "title": "Pebble Hills and Zaragoza (site plan)",
+   "location": "South of Pebble Hills Blvd. and West of N. Zaragoza Rd.",
+   "district": "5",
+   "acres": 3.5,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Multifamily on 3.5 ac; no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-03-12",
+   "item": "4",
+   "case_no": "SUSU25-00047",
+   "type": "Subdivision",
+   "title": "North Goza Subdivision",
+   "location": "North of Zaragoza Rd. and West of North Loop Dr.",
+   "district": "7",
+   "acres": 7,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Two commercial lots on 7 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-03-12",
+   "item": "5",
+   "case_no": "SUSU26-00008",
+   "type": "Major preliminary",
+   "title": "Vista del Norte Estates Unit Five",
+   "location": "South of Patriot Blvd. and West of Dyer St.",
+   "district": "4",
+   "acres": 108.79,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "550 single-family lots on 108.79 ac. Streets are an estimate: Unit Six's plat works out to about 41 ft of street per lot, so about 22,500 ft of 32 ft street here (not measured from this plat). Home value uses the North East median (area match is an assumption).",
+   "source": "Legistar staff report",
+   "units": 550,
+   "nonres_sf": 0,
+   "net_annual": 83832,
+   "net_lifecycle": -202285,
+   "net_stress": -381014,
+   "be_lifecycle": 306468,
+   "be_stress": 378841,
+   "street_replacement": 286118,
+   "before_resurf": 217950,
+   "net_per_acre": 771,
+   "breakeven_value": 212065,
+   "street_basis": "From plat: 22500 ft street",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 225500,
+   "sm_net": -7550,
+   "resurfacing": 134118,
+   "lane_miles": 11.364,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 699919,
+       "n": "$131.85M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 17758,
+       "n": "$1,775,837 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 117342,
+       "n": "22,261 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 8879,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 7945,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -397370,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -16485,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -36246,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -55000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -104418,
+       "n": "11.36 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -24374,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -134118,
+       "n": "4.26 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 83832,
+     "inputs": {
+      "residents": 1100,
+      "value": 131848750,
+      "service_hours": 22261,
+      "lane_miles": 11.36
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 699919,
+       "n": "$131.85M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 17758,
+       "n": "$1,775,837 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 117342,
+       "n": "22,261 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 8879,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 7945,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -397370,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -16485,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -36246,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -55000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -104418,
+       "n": "11.36 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -24374,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -134118,
+       "n": "4.26 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -286118,
+       "n": "11.36 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -202285,
+     "inputs": {
+      "residents": 1100,
+      "value": 131848750,
+      "service_hours": 22261,
+      "lane_miles": 11.36
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 629927,
+       "n": "$131.85M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 17758,
+       "n": "$1,775,837 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 117342,
+       "n": "22,261 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 8879,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 7945,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -397370,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -16485,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -144983,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -55000,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": -104418,
+       "n": "11.36 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -24374,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": -134118,
+       "n": "4.26 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": -286118,
+       "n": "11.36 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": -381014,
+     "inputs": {
+      "residents": 1100,
+      "value": 131848750,
+      "service_hours": 22261,
+      "lane_miles": 11.36
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-03-12",
+   "item": "6",
+   "case_no": "SUSU26-00009",
+   "type": "Resubdivision",
+   "title": "Spanish Courts Replat A",
+   "location": "North of Gomez Rd. and West of Westside Dr.",
+   "district": "1",
+   "acres": 1.06,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Replat of 1.06 ac into 3 single-family lots (0.29 to 0.47 ac), scored with no new public streets. Home value uses the Upper West Side median (assumption).",
+   "source": "Legistar staff report",
+   "units": 3,
+   "nonres_sf": 0,
+   "net_annual": 3945,
+   "net_lifecycle": 3945,
+   "net_stress": 2760,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 3945,
+   "net_per_acre": 3722,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 3960,
+   "sm_net": -14,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5924,
+       "n": "$1.12M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 150,
+       "n": "$15,031 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 75,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -198,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 3945,
+     "inputs": {
+      "residents": 6,
+      "value": 1116000,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5924,
+       "n": "$1.12M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 150,
+       "n": "$15,031 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 75,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -198,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 3945,
+     "inputs": {
+      "residents": 6,
+      "value": 1116000,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 5332,
+       "n": "$1.12M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 150,
+       "n": "$15,031 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 640,
+       "n": "121 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 75,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 43,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -2167,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -90,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -791,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -300,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -133,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 2760,
+     "inputs": {
+      "residents": 6,
+      "value": 1116000,
+      "service_hours": 121,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-02-26",
+   "item": "2",
+   "case_no": "SUSU25-00095",
+   "type": "Subdivision",
+   "title": "Spare Feet Unit One",
+   "location": "South of Pellicano Dr. and West of Darrington Rd.",
+   "district": "ETJ",
+   "acres": 15.44,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One non-residential lot.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-02-26",
+   "item": "3",
+   "case_no": "PZRZ25-00023",
+   "type": "Rezoning",
+   "title": "Transmountain and Desert Blvd rezoning (R-5 to C-3)",
+   "location": "Generally East of North Desert Blvd. and North of Transmountain Rd.",
+   "district": "1",
+   "acres": 9.38,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Commercial rezoning on 9.38 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "2",
+   "case_no": "SUSU25-00099",
+   "type": "Subdivision",
+   "title": "Hills Green Hills Subdivision",
+   "location": "South of Pebble Hills Dr. and West of Zaragoza Rd.",
+   "district": "5",
+   "acres": 3.5,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One residential/multifamily lot on 3.5 ac; no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "3",
+   "case_no": "SUSU25-00104",
+   "type": "Subdivision",
+   "title": "North Loop Village Apartments",
+   "location": "East of Yarbrough Dr. and North of North Loop Dr.",
+   "district": "7",
+   "acres": 7.45,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One multifamily lot on 7.45 ac; no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "4",
+   "case_no": "SUSU25-00106",
+   "type": "Subdivision",
+   "title": "Emerald Heights Unit Four Replat A",
+   "location": "Emerald Heights, ETJ",
+   "district": "ETJ",
+   "acres": 0.28,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One residential lot.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Outside city limits: no City tax revenue unless annexed",
+   "status": "Outside city (ETJ)"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "5",
+   "case_no": "SUSU25-00097",
+   "type": "Major combination",
+   "title": "Ardent Estates",
+   "location": "North of Westside Dr. and West of Upper Valley Rd.",
+   "district": "1",
+   "acres": 4.33,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Six single-family lots (0.56 ac and up) on 4.33 ac; street lengths are not in the staff report. Home value uses the Upper West Side median (assumption). Indicative only: at Golden Valley's street density (0.087 lane mi/acre) the lifecycle net would be about -$9,799 a year.",
+   "source": "Legistar staff report",
+   "units": 6,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "street lengths from the plat",
+   "status": "Needs input",
+   "notes_extra": "Indicative only: at Golden Valley's street density (0.087 lane mi/acre) the lifecycle net would be about -$9,799 a year.",
+   "indicative_lifecycle": -9799
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "6",
+   "case_no": "SUSU25-00105",
+   "type": "Subdivision",
+   "title": "Pebble Hills Medical 2",
+   "location": "South of Pebble Hills Dr. and West of Zaragoza Rd.",
+   "district": "5",
+   "acres": 12.08,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "One apartment lot (2.76 ac) and one commercial lot (9.32 ac); no building sizes.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "7",
+   "case_no": "SUSU25-00096",
+   "type": "Resubdivision",
+   "title": "Lomas del Oeste Replat A",
+   "location": "North of Redd Rd. and West of Resler Dr.",
+   "district": "1",
+   "acres": 4.49,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Two commercial lots on 4.49 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "8",
+   "case_no": "PZRZ25-00026",
+   "type": "Rezoning",
+   "title": "Gateway South and Edgar Park (R-4 to A-2)",
+   "location": "North of Edgar Park Ave. and west of Gateway South Blvd",
+   "district": "2",
+   "acres": 0.54,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Multifamily on 0.54 ac; no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-02-12",
+   "item": "9",
+   "case_no": "PZRZ25-00020",
+   "type": "Rezoning",
+   "title": "210 Lee (M-1 to C-4)",
+   "location": "210 N. Lee St.",
+   "district": "8",
+   "acres": 2.11,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Commercial rezoning on 2.11 ac; no building area.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "2",
+   "case_no": "PSEN25-00007",
+   "type": "Plat extension",
+   "title": "Mercury Street Subdivision extension",
+   "location": "South of Moonlight Ave. and west of US-54",
+   "district": "2",
+   "acres": 1.153,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Time extension on an approved plat",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "3",
+   "case_no": "SUSU25-00081",
+   "type": "Major combination",
+   "title": "Ocotillo Estates Unit Six",
+   "location": "East of Redd Rd. and South of Transmountain Rd.",
+   "district": "1",
+   "acres": 21.1,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "11 residential lots (0.58 to 1.17 ac) on 21.10 ac; street lengths are not in the staff report. Home value uses the Upper West Side median (area match is an assumption). Indicative only: at Golden Valley's street density (0.087 lane mi/acre) the lifecycle net would be about -$71,732 a year.",
+   "source": "Legistar staff report",
+   "units": 11,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "street lengths from the plat",
+   "status": "Needs input",
+   "notes_extra": "Indicative only: at Golden Valley's street density (0.087 lane mi/acre) the lifecycle net would be about -$71,732 a year.",
+   "indicative_lifecycle": -71732
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "4",
+   "case_no": "PZRZ25-00019",
+   "type": "Rezoning",
+   "title": "529 Schwabe (reconsideration)",
+   "location": "529 Schwabe St.",
+   "district": "7",
+   "acres": 0.592,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Rezoning R-F to R-3A for one single-family dwelling on 0.592 ac; no new streets. Home value uses the model default.",
+   "source": "Legistar staff report",
+   "units": 1,
+   "nonres_sf": 0,
+   "net_annual": 780,
+   "net_lifecycle": 780,
+   "net_stress": 437,
+   "be_lifecycle": 133361,
+   "be_stress": 187279,
+   "street_replacement": 0,
+   "before_resurf": 780,
+   "net_per_acre": 1318,
+   "breakeven_value": 133361,
+   "street_basis": "No new public streets",
+   "missing": "",
+   "status": "Net positive",
+   "gf_net": 792,
+   "sm_net": -11,
+   "resurfacing": 0,
+   "lane_miles": 0,
+   "detail": {
+    "operating": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1460,
+       "n": "$0.27M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 37,
+       "n": "$3,703 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 19,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -66,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "not charged in this view"
+      }
+     ],
+     "total": 780,
+     "inputs": {
+      "residents": 2,
+      "value": 274951,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    },
+    "lifecycle": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1460,
+       "n": "$0.27M taxable value at 0.5309 per $100"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 37,
+       "n": "$3,703 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 19,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -66,
+       "n": "25% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 780,
+     "inputs": {
+      "residents": 2,
+      "value": 274951,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    },
+    "stress": {
+     "lines": [
+      {
+       "g": "Revenue",
+       "l": "General Fund property tax",
+       "v": 1314,
+       "n": "$0.27M taxable value at 0.4778 per $100 (stress: rate x 0.9)"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund sales tax",
+       "v": 37,
+       "n": "$3,703 taxable resident spending"
+      },
+      {
+       "g": "Revenue",
+       "l": "General Fund other revenue",
+       "v": 213,
+       "n": "40 service hours"
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro sales tax",
+       "v": 19,
+       "n": ""
+      },
+      {
+       "g": "Revenue",
+       "l": "Sun Metro other revenue",
+       "v": 14,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Police, Fire and Public Health",
+       "v": -722,
+       "n": "100% variable with population in every view"
+      },
+      {
+       "g": "Cost",
+       "l": "Library",
+       "v": -30,
+       "n": "per resident"
+      },
+      {
+       "g": "Cost",
+       "l": "Other General Fund departments",
+       "v": -264,
+       "n": "100% treated as variable with population"
+      },
+      {
+       "g": "Cost",
+       "l": "Parks",
+       "v": -100,
+       "n": "2 acres per 1,000 residents"
+      },
+      {
+       "g": "Cost",
+       "l": "Street maintenance",
+       "v": 0,
+       "n": "0.00 new lane miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Sun Metro service",
+       "v": -44,
+       "n": ""
+      },
+      {
+       "g": "Cost",
+       "l": "Street resurfacing",
+       "v": 0,
+       "n": "0.00 new centerline miles"
+      },
+      {
+       "g": "Cost",
+       "l": "Street replacement (annualized)",
+       "v": 0,
+       "n": "0.00 lane mi x $1,510,701 / 60 yr"
+      }
+     ],
+     "total": 437,
+     "inputs": {
+      "residents": 2,
+      "value": 274951,
+      "service_hours": 40,
+      "lane_miles": 0
+     }
+    }
+   }
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "5",
+   "case_no": "PZRZ25-00025",
+   "type": "Rezoning",
+   "title": "8612-8618 Neptune (R-4 to A-2)",
+   "location": "8612, 8614, 8616 and 8618 Neptune St.",
+   "district": "2",
+   "acres": 0.94,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Multifamily on 0.94 ac; the staff report gives no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "6",
+   "case_no": "PZRZ25-00024",
+   "type": "Rezoning",
+   "title": "7912 North Loop (R-3 to S-D)",
+   "location": "7912 North Loop Dr.",
+   "district": "7",
+   "acres": 0.11,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Rezoning with a detailed site plan on 0.11 ac; use and size are not stated in the report text.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "7",
+   "case_no": "PZST25-00012",
+   "type": "Special permit",
+   "title": "2000 Grandview",
+   "location": "2000 Grandview Ave.",
+   "district": "8",
+   "acres": 0.1,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Single infill lot",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "8",
+   "case_no": "PZST25-00013",
+   "type": "Special permit",
+   "title": "3305 Hiawatha",
+   "location": "3305 Hiawatha Dr.",
+   "district": "6",
+   "acres": 0.24,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Setback reduction on an existing home",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "9",
+   "case_no": "PZST24-00019",
+   "type": "Special permit",
+   "title": "2928 Pershing",
+   "location": "2928 Pershing Dr",
+   "district": "2",
+   "acres": 0.4,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "Parking reduction for a restaurant use",
+   "status": "Not scored"
+  },
+  {
+   "meeting": "2026-01-29",
+   "item": "10",
+   "case_no": "PZDS25-00041",
+   "type": "Detailed site plan",
+   "title": "2611 John Hayes (apartments)",
+   "location": "2611 John Hayes St.",
+   "district": "5",
+   "acres": 2.59,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "Multifamily on 2.59 ac; the staff report gives no unit count.",
+   "source": "Legistar staff report",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "units or floor area",
+   "status": "Needs input"
+  },
+  {
+   "meeting": "2026-01-15",
+   "item": "1",
+   "case_no": "BC-1611",
+   "type": "Meeting",
+   "title": "January 15 meeting",
+   "location": "",
+   "district": "",
+   "acres": null,
+   "zone_from": "",
+   "zone_to": "",
+   "staff_rec": "",
+   "outcome": "",
+   "notes": "",
+   "source": "https://elpasotexas.legistar.com/Calendar.aspx",
+   "units": 0,
+   "nonres_sf": 0,
+   "net_annual": null,
+   "net_lifecycle": null,
+   "net_stress": null,
+   "be_lifecycle": null,
+   "be_stress": null,
+   "street_replacement": null,
+   "before_resurf": null,
+   "net_per_acre": null,
+   "breakeven_value": null,
+   "street_basis": "",
+   "missing": "No staff reports are posted on Legistar for this meeting",
    "status": "Not scored"
   }
  ],
